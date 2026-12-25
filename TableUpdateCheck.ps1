@@ -49,7 +49,7 @@ foreach ($table in $tables) {
 
     Write-Progress `
         -Activity "Checking Media ($($tableIndex + 1)/$tablesCount)" `
-        -status $VpsTableName `
+        -status $basename `
         -PercentComplete (($tableIndex / $tablesCount) * 100)
     $tableIndex++
 
