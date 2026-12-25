@@ -33,7 +33,7 @@ Param(
 $pinballxdatabase = './pinballxdatabase.csv'
 
 Write-Host "* Loading VPS data from '$pinballxdatabase'"
-$csv = Get-Content -LiteralPath $pinballxdatabase -ErrorAction Stop | ConvertFrom-Csv
+$csv = Import-Csv -LiteralPath $pinballxdatabase -ErrorAction Stop
 
 Write-Host "* Scanning tables in '$TablePath'"
 $tables = Get-ChildItem -Recurse -File -Include '*.vpx' $TablePath

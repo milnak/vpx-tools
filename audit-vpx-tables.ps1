@@ -27,6 +27,11 @@ $logFilename = "$env:AppData\VPinballX\$VpxVersion\vpinball.log"
 $tableFiles = Get-ChildItem -LiteralPath $TablePath -Filter '*.vpx' -Recurse
 $tablesCount = $tableFiles.Count
 
+if ($tablesCount -eq 0) {
+    Write-Warning "No tables found in '$TablePath'"
+    return
+}
+
 Write-Verbose "Starting table audit for $tablesCount tables"
 for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
     $tableFile = $tableFiles[$tableIndex]
