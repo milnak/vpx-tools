@@ -16,7 +16,7 @@ $output `
 [CmdletBinding()]
 Param(
     [string]$VpxVersion = '10.9',
-    [string]$VpxExe = '.\VPinballX_BGFX64.exe',
+    [string]$VpxExePath = '.\VPinballX_BGFX64.exe',
     # e.g. "tables\Lost World (Bally 1978)"
     [string]$TablePath = '.\tables',
     [switch]$AuditOnly
@@ -26,9 +26,6 @@ $logFilename = "$env:AppData\VPinballX\$VpxVersion\vpinball.log"
 
 $tableFiles = Get-ChildItem -LiteralPath $TablePath -Filter '*.vpx' -Recurse
 $tablesCount = $tableFiles.Count
-
-$VpxExePath = """$(Resolve-Path $VpxExe -ErrorAction Stop)"""
-Write-Verbose "Resolved VpxExePath: $VpxExePath"
 
 Write-Verbose "Starting table audit for $tablesCount tables"
 for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
@@ -115,6 +112,7 @@ for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
     $currentFilePath = $null
     $inOnLogMessage = $false
     $logMessage = ""
+    $messageShown = $false
 
     for ($i = 0; $i -lt $log.Length; $i++) {
         $line = $log[$i]
@@ -158,7 +156,14 @@ for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
                 }
 
                 "$function;$currentFilePath;$message"
+                $messageShown = $true
             }
         }
+    }
+    if (-not $messageShown) {
+        Write-Host -ForegroundColor Green "'$currentFilePath' GOOD"
+    }
+    else {
+        Write-Host -ForegroundColor Red "'$currentFilePath' BAD"
     }
 }
