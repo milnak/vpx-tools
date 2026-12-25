@@ -1,20 +1,21 @@
 ﻿[CmdletBinding()]
-Param([string]$Path = '.')
+Param([string]$VpxExePath = '.')
 
 function Get-GithubUpdate {
     param (
-        [Parameter(Mandatory)][string]$Path,
+        [Parameter(Mandatory)][string]$VpxExePath,
         [Parameter(Mandatory)][string]$Repo
     )
 
     Write-Host "Checking $Repo for updates..."
 
-    $vpxItem = Get-Item -LiteralPath $Path -ErrorAction SilentlyContinue
+    $vpxItem = Get-Item -LiteralPath $VpxExePath -ErrorAction SilentlyContinue
     if ($vpxItem) {
         # e.g. "3.7.0.222.8133307"
         $localVersion = $vpxItem.VersionInfo.ProductVersion # -replace '\.\d+$',''
     }
     else {
+        Write-Warning "'$VpxExePath' not found. Assuming new install."
         $localVersion = '0.0.0.0'
     }
 
@@ -33,7 +34,7 @@ function Get-GithubUpdate {
     @{
         OnlineVersion = $onlineVersion
         LocalVersion  = $localVersion
-        Path          = $Path
+        Path          = $VpxExePath
         Assets        = $json.assets.browser_download_url
     }
 }
@@ -72,8 +73,10 @@ function Show-UpdateResult {
 
 ### Visual Pinball X
 
-$destination = Resolve-Path -LiteralPath $Path
-$result = Get-GithubUpdate -Path (Join-Path -Path $destination -ChildPath 'VPinballX_BGFX64.exe') -Repo 'vpinball/vpinball'
+$destination = Resolve-Path -LiteralPath $VpxExePath
+$result = Get-GithubUpdate  `
+    -VpxExePath (Join-Path -Path $destination -ChildPath 'VPinballX_BGFX64.exe') `
+    -Repo 'vpinball/vpinball'
 if ($result) {
     # 10.9: For Windows, use the standard build
     # e.g. /releases/download/v10.9.0-7447-53174468b/VPinballX-10.9.0-7447-53174468b-windows-x64-Release.zip
@@ -87,7 +90,7 @@ if ($result) {
 
 ### Visual PinMAME
 
-# $vpinmame_path = Join-Path -Path $Path -ChildPath 'VPinMAME'
+# $vpinmame_path = Join-Path -Path $VpxExePath -ChildPath 'VPinMAME'
 # New-Item -Path $vpinmame_path -ItemType Directory -ErrorAction SilentlyContinue | Out-Null
 # New-Item -Path (Join-Path -Path $vpinmame_path -ChildPath 'roms') -ItemType Directory -ErrorAction SilentlyContinue | Out-Null
 # $vpinmame_path = Resolve-Path -LiteralPath $vpinmame_path
