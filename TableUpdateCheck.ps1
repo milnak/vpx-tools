@@ -79,10 +79,17 @@ foreach ($table in $tables) {
     }
     else {
         if ($results.'Table Name (Manufacturer Year)' -ne $basename) {
-            "$VpsTableName (IPDB $($results.'IPDB Number')): $($matches['Version']) -> $($results.'Table Version')"
-            # TODO: Read vpsdb.json and match "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=[ipdb_number]",
-            # e.g. $r = $vps | Where-Object ipdbUrl -like '*?id=1281'; $r.tableFiles | Where-Object authors ...
-            # to get the corresponding table files from the VPS database.
+            $ipdbNumber = $results.'IPDB Number'
+            $tableVersion = $results.'Table Version'
+            $version = $matches['Version']
+            "$VpsTableName (IPDB $ipdbNumber): $version -> $tableVersion"
+            if (Test-Path -PathType Leaf '.\puplookup.csv') {
+                # Find the download URL
+                $puplookupResult = Import-Csv '.\puplookup.csv' | Where-Object { $_.IPDBNum -eq $ipdbNumber -and $_.GAMEVER -eq $tableVersion }
+                if ($puplookupResult.Count -eq 1 -and $puplookupResult.WebLink2URL) {
+                    "  URL: $($puplookupResult.WebLink2URL)"
+                }
+            }
             ++$outOfDate
         }
     }
