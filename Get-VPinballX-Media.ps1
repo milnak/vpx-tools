@@ -306,7 +306,7 @@ function Get-VpsDb {
     if ($localVpsDbVersion -ne $remoteVpsDbVersion) {
         Write-Verbose "Local VPSdb version $localVpsDbVersion"
 
-        Write-Host "Downloading latest $VpsdbPath ($remoteVpsDbVersion)"
+        Write-Host "Updating $VpsdbPath $localVpsDbVersion -> $remoteVpsDbVersion"
         $content = Invoke-RestMethod -Uri $VpsDbUrl
         $content | ConvertTo-Json -Depth 5 | Set-Content -Path $VpsdbPath -Encoding UTF8
 

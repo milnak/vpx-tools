@@ -60,7 +60,8 @@ foreach ($table in $tables) {
         continue
     }
 
-    # Versions aren't always in a standard format (e.g.), so we need to handle exceptions
+    # Versions aren't always in a standard format (e.g.), so we need to handle exceptions,
+    # but if it is, normalize it so that "1.0.0" matches "1.0"
     try {
         $tableVersion = ([Version]$results.'Table Version').ToString()
     }
@@ -78,7 +79,10 @@ foreach ($table in $tables) {
     }
     else {
         if ($results.'Table Name (Manufacturer Year)' -ne $basename) {
-            "$VpsTableName : $($matches['Version']) -> $($results.'Table Version')"
+            "$VpsTableName (IPDB $($results.'IPDB Number')): $($matches['Version']) -> $($results.'Table Version')"
+            # TODO: Read vpsdb.json and match "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=[ipdb_number]",
+            # e.g. $r = $vps | Where-Object ipdbUrl -like '*?id=1281'; $r.tableFiles | Where-Object authors ...
+            # to get the corresponding table files from the VPS database.
             ++$outOfDate
         }
     }
