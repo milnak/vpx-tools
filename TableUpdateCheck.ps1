@@ -12,7 +12,13 @@ $csv = Get-Content -LiteralPath $pinballxdatabase -ErrorAction Stop | ConvertFro
 
 Write-Host "* Scanning tables in '$TablePath'"
 $tables = Get-ChildItem -Recurse -File -Include '*.vpx' $TablePath
+
 $tablesCount = $tables.Count
+if ($tablesCount -eq 0) {
+    Write-Warning "No tables found in '$TablePath'"
+    return
+}
+
 $tableIndex = 0
 
 $header = "Report for '$(Resolve-Path $TablePath)'"
