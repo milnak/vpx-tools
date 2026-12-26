@@ -31,10 +31,10 @@ try {
         $relativePath = Resolve-Path -Relative -LiteralPath $directoryName
 
         $instructionList += "Write-Host -ForegroundColor Cyan ""Processing: $($table.BaseName) ($($tableIndex + 1)/$tablesCount)"""
-        $instructionList += "New-Item -Path ""$relativePath"" -ItemType Directory -Verbose | Out-Null"
+        $instructionList += "New-Item -Path ""$relativePath"" -ItemType Directory  | Out-Null"
 
         Get-ChildItem -LiteralPath $directoryName -File | Where-Object Extension -in '.vpx', '.info', '.directb2s' | ForEach-Object {
-            $instructionList += "Copy-Item -LiteralPath ""$($_.FullName)"" -Destination ""$relativePath"" -Verbose"
+            $instructionList += "Copy-Item -LiteralPath ""$($_.FullName)"" -Destination ""$relativePath"" "
         }
 
         # only include select subfolders (skip "cache", "user", "nvram", "pinmame\cfg", "pinmame\user", etc.)
@@ -42,10 +42,10 @@ try {
         foreach ($subfolder in $subfolders) {
             $path = Join-Path -Path $relativePath -ChildPath $subfolder
             if (Test-Path -LiteralPath $path -PathType Container) {
-                $instructionList += "New-Item -Path ""$path"" -ItemType Directory -Verbose| Out-Null"
+                $instructionList += "New-Item -Path ""$path"" -ItemType Directory | Out-Null"
                 if (Test-Path $path) {
                     $instructionList += Get-ChildItem -Recurse -File -LiteralPath $path | ForEach-Object {
-                        "Copy-Item -LiteralPath ""$($_.FullName)"" -Destination ""$path"" -Verbose"
+                        "Copy-Item -LiteralPath ""$($_.FullName)"" -Destination ""$path"" "
                     }
                 }
             }
