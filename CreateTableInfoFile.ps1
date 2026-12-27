@@ -58,23 +58,38 @@ foreach ($table in $tables) {
     }
 
     $infoFile = "$directory\$($leaf).info"
-    if (Test-Path $infoFile) {
-        Write-Host -ForegroundColor Yellow "Info file already exists for '$basename'. Skipping."
-        continue
+    $infoObject = Get-Content -LiteralPath $infoFile -ErrorAction SilentlyContinue | ConvertFrom-Json
+
+    # Update infoObject with CSV data if not already present
+
+    if (-not $infoObject) {
+        $infoObject = [PSCustomObject]@{}
+    }
+    if (-not $infoObject.Info) {
+        $infoObject | Add-Member -MemberType NoteProperty -Name 'Info' -Value ([PSCustomObject]@{}) -Force
+    }
+    if (-not $infoObject.Info.IPDBId) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'IPDBId' -Value $matchingCsv.'IPDB Number' -Force
+    }
+    if (-not $infoObject.Info.Title) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'Title' -Value (($matchingCsv.'Table Name (Manufacturer Year)' -split ' \(')[0]) -Force
+    }
+    if (-not $infoObject.Info.Manufacturer) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'Manufacturer' -Value $matchingCsv.'Manufacturer' -Force
+    }
+    if (-not $infoObject.Info.Year) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'Year' -Value $matchingCsv.'Year' -Force
+    }
+    if (-not $infoObject.Info.Type) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'Type' -Value $matchingCsv.'Type' -Force
+    }
+    if (-not $infoObject.Info.Themes) {
+        $infoObject.Info | Add-Member -MemberType NoteProperty -Name 'Themes' -Value @($matchingCsv.'Theme' -split ', ') -Force
     }
 
-    $info = @{
-        Info = @{
-            IPDBId = $matchingCsv.'IPDB Number'
-            Title = ($matchingCsv.'Table Name (Manufacturer Year)' -split ' \(')[0]
-            Manufacturer = $matchingCsv.'Manufacturer'
-            Year = $matchingCsv.'Year'
-            Type = $matchingCsv.'Type'
-            Themes = @($matchingCsv.'Theme' -split ', ')
-            # VPSId = "HBj7RE1v"
-        }
-    }
+    # VPSId is in puplookup, but not pinballxdatabase.
+    # if (-not $infoObject.Info.VPSId) {
 
-    $info | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $infoFile
+    $infoObject | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $infoFile
 }
 
