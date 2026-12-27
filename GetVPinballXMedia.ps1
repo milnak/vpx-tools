@@ -336,7 +336,7 @@ function Get-VpsDb {
 # MAIN
 
 Write-Verbose "Initializing VPSdb"
-$vpsdbData = Get-VpsDb -VpsdbPath $vpsdbPath -VpsPupLookupPath $vpspuplookuppath
+Get-VpsDb -VpsdbPath $vpsdbPath -VpsPupLookupPath $vpspuplookuppath
 
 $vpsdbData = Get-Content -Path $vpsdbPath -Raw -errorAction Stop | ConvertFrom-Json
 
@@ -377,10 +377,7 @@ for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
         -PercentComplete (($tableIndex / $tablesCount) * 100)
 
     $tableMediaJson = $vpinmediadbjson.$($lookupResult.id)
-    if (-not $tableMediaJson) {
-        Write-Warning "No media found for '$($tableFullName)' (VPSDB ID: $vpsDbId)."
-    }
-    else {
+    if ($tableMediaJson) {
         Write-Verbose "vpinmedia JSON for table: $($tableFullName) [$vpsDbId]: $($tableMediaJson | ConvertTo-Json -Compress)"
 
         DownloadMediaForTable `
@@ -389,6 +386,21 @@ for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
             -Tableid $vpsDbId `
             -TableFullName $tableFullName
     }
+    # else {
+    #     # try VPS DB as a backup for media
+    #     $json = $vpsdbData | Where-Object { $_.id -eq $vpsDbId }
+    #     if ($json) {
+    #         Write-Host "Found data in vpsdb for $($tableFullName):"
+    #         Write-Host "Table Image:"
+    #         Write-Host ($json.tableFiles | Where-Object tableFormat -eq 'VPX' | Select-Object -ExpandProperty imgUrl)
+    #         Write-Host "B2S Files:"
+    #         Write-Host ($json.b2sFiles | Select-Object -ExpandProperty urls)
+    #         Write-Host "Wheel Art Files:"
+    #         Write-Host ($json.wheelArtFiles | Select-Object -ExpandProperty urls)
+    #         Write-Host "Topper Files:"
+    #         Write-Host ($json.topperFiles | Select-Object -ExpandProperty urls)
+    #     }
+    # }
 }
 
 Write-Progress -Activity "Downloading media" -Status "Completed" -PercentComplete 100

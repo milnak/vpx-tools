@@ -13477,99 +13477,6 @@
     ]
   },
   {
-    "tableFiles": [
-      {
-        "id": "rGsmTUWZzM",
-        "version": "1.0",
-        "createdAt": 1783704960000,
-        "updatedAt": 1791044889629,
-        "authors": [
-          "AxePin",
-          "Wiesshund",
-          "Starman",
-          "Rosve",
-          "Koadic",
-          "Rascal",
-          "Pinuck",
-          "JPSalas"
-        ],
-        "urls": [
-          {
-            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=19845"
-          }
-        ],
-        "features": [
-          "SSF",
-          "incl. B2S",
-          "no ROM",
-          "MOD"
-        ],
-        "tableFormat": "VPX",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/rGsmTUWZzM_1791044854321.webp",
-        "parentId": "VMy2OHlC",
-        "comment": "Mod of Jungle Queen (Gottlieb 1977) by Wiesshund",
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        }
-      },
-      {
-        "comment": "",
-        "authors": [
-          "Wiesshund",
-          "Starman",
-          "Rosve",
-          "Koadic",
-          "Rascal",
-          "Pinuck",
-          "JPSalas"
-        ],
-        "version": "4.0",
-        "urls": [
-          {
-            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=15576"
-          }
-        ],
-        "tableFormat": "VPX",
-        "id": "VMy2OHlC",
-        "features": [
-          "SSF",
-          "incl. B2S",
-          "no ROM"
-        ],
-        "updatedAt": 1752343580685,
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "createdAt": 1694901600000,
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/VMy2OHlC_1752343579413.webp"
-      }
-    ],
-    "broken": false,
-    "year": 1977,
-    "wheelArtFiles": [
-      {
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "updatedAt": 1356217200000,
-        "id": "53Mp_e5M",
-        "urls": [
-          {
-            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=7189"
-          }
-        ],
-        "authors": [
-          "Fuzzi23"
-        ],
-        "version": "1.0.0"
-      }
-    ],
-    "designers": [
-      "Ed Krynski"
-    ],
     "mediaPackFiles": [
       {
         "game": {
@@ -13583,112 +13490,244 @@
             "url": "https://www.vpforums.org/index.php?app=downloads&showfile=8763"
           }
         ],
+        "version": "1.0",
         "authors": [
           "Starman"
-        ],
-        "version": "1.0"
+        ]
       }
     ],
-    "theme": [
-      "Fantasy"
-    ],
-    "players": 4,
-    "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1340",
-    "updatedAt": 1791044889629,
-    "tutorialFiles": [
-      {
-        "updatedAt": 1755904241444,
-        "authors": [
-          "Pinball Primer"
-        ],
-        "title": " Jungle Queen",
-        "createdAt": 1755904241444,
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "id": "XDA1-HbLwC",
-        "url": "https://pinballprimer.github.io/junglequeen_GrNnr.html"
-      },
-      {
-        "youtubeId": "dxXHpLGQIaY",
-        "createdAt": 1752343598410,
-        "id": "uSQP4YrvZP",
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "authors": [
-          "chuckwurt"
-        ],
-        "updatedAt": 1752343609425,
-        "title": "Jungle Queen Pinball Minutorial"
-      },
-      {
-        "youtubeId": "AbFOMWyU_eA",
-        "authors": [
-          "PAPA Pinball",
-          "Bowen Kerins"
-        ],
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "createdAt": 1705708809219,
-        "id": "O4x76dA7lf",
-        "updatedAt": 1705708814791,
-        "title": "Jungle Queen Pinball Tutorial"
-      }
-    ],
-    "manufacturer": "Gottlieb",
     "name": "Jungle Queen",
+    "wheelArtFiles": [
+      {
+        "game": {
+          "id": "0EV7UN88",
+          "name": "Jungle Queen"
+        },
+        "updatedAt": 1356217200000,
+        "id": "53Mp_e5M",
+        "urls": [
+          {
+            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=7189"
+          }
+        ],
+        "version": "1.0.0",
+        "authors": [
+          "Fuzzi23"
+        ]
+      }
+    ],
+    "lastCreatedAt": 1798197635000,
     "id": "0EV7UN88",
-    "lastCreatedAt": 1783704960000,
     "b2sFiles": [
       {
-        "game": {
-          "id": "0EV7UN88",
-          "name": "Jungle Queen"
-        },
-        "updatedAt": 1710005304359,
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/0EV7UN88_b2s_1698246896133.webp",
+        "features": [
+          "2Screens"
+        ],
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/16013-jungle-queen-gottlieb-1977/"
           }
         ],
-        "features": [
-          "2Screens"
-        ],
+        "version": "1.0.0",
+        "game": {
+          "name": "Jungle Queen",
+          "id": "0EV7UN88"
+        },
+        "id": "ap7BCNfZGq",
+        "updatedAt": 1710005304359,
+        "createdAt": 1695513600000,
         "authors": [
           "Wildman"
-        ],
-        "version": "1.0.0",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/0EV7UN88_b2s_1698246896133.webp",
-        "createdAt": 1695513600000,
-        "id": "ap7BCNfZGq"
+        ]
       }
     ],
-    "type": "EM",
+    "tableFiles": [
+      {
+        "comment": "Mod of Jungle Queen (Gottlieb 1977) by Wiesshund",
+        "features": [
+          "SSF",
+          "incl. B2S",
+          "no ROM",
+          "MOD"
+        ],
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/rGsmTUWZzM_1791044854321.webp",
+        "urls": [
+          {
+            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=19845"
+          }
+        ],
+        "version": "1.0",
+        "game": {
+          "name": "Jungle Queen",
+          "id": "0EV7UN88"
+        },
+        "id": "rGsmTUWZzM",
+        "updatedAt": 1791044889629,
+        "createdAt": 1783704960000,
+        "authors": [
+          "AxePin",
+          "Wiesshund",
+          "Starman",
+          "Rosve",
+          "Koadic",
+          "Rascal",
+          "Pinuck",
+          "JPSalas"
+        ],
+        "parentId": "VMy2OHlC"
+      },
+      {
+        "comment": "",
+        "features": [
+          "SSF",
+          "incl. B2S",
+          "no ROM"
+        ],
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/VMy2OHlC_1752343579413.webp",
+        "urls": [
+          {
+            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=15576"
+          }
+        ],
+        "version": "4.0",
+        "game": {
+          "name": "Jungle Queen",
+          "id": "0EV7UN88"
+        },
+        "id": "VMy2OHlC",
+        "updatedAt": 1752343580685,
+        "createdAt": 1694901600000,
+        "authors": [
+          "Wiesshund",
+          "Starman",
+          "Rosve",
+          "Koadic",
+          "Rascal",
+          "Pinuck",
+          "JPSalas"
+        ]
+      },
+      {
+        "comment": "Mod of Jungle Queen (Gottlieb 1977) by Wiesshund",
+        "features": [
+          "Fleep",
+          "Hybrid",
+          "MOD",
+          "SSF",
+          "VR",
+          "incl. B2S",
+          "nFozzy",
+          "no ROM"
+        ],
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Ltvo0W2Mhw_1798343123.webp",
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33978-jungle-queen-gottlieb-1977-hybrid-vr-room-cabinet-desktop/"
+          }
+        ],
+        "version": "1.0",
+        "game": {
+          "name": "Jungle Queen",
+          "id": "0EV7UN88"
+        },
+        "id": "Ltvo0W2Mhw",
+        "updatedAt": 1798343051287,
+        "createdAt": 1798197635000,
+        "authors": [
+          "Phil_",
+          "Wiesshund",
+          "Starman",
+          "Rosve",
+          "Koadic",
+          "Rascal",
+          "Pinuck",
+          "JPSalas"
+        ],
+        "parentId": "VMy2OHlC"
+      }
+    ],
     "topperFiles": [
       {
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/21574-jungle-princess-gottlieb-1977-and-jungle-queen-gottlieb-1977-topper-video/"
+          }
+        ],
+        "version": "1.0",
         "game": {
           "id": "0EV7UN88",
           "name": "Jungle Queen"
         },
         "id": "ECTLyk616R",
+        "updatedAt": 1726063529958,
         "authors": [
           "Guet35"
         ],
-        "updatedAt": 1726063529958,
-        "createdAt": 1725840000000,
-        "version": "1.0",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/21574-jungle-princess-gottlieb-1977-and-jungle-queen-gottlieb-1977-topper-video/"
-          }
-        ]
+        "createdAt": 1725840000000
       }
-    ]
+    ],
+    "tutorialFiles": [
+      {
+        "game": {
+          "id": "0EV7UN88",
+          "name": "Jungle Queen"
+        },
+        "id": "XDA1-HbLwC",
+        "updatedAt": 1755904241444,
+        "url": "https://pinballprimer.github.io/junglequeen_GrNnr.html",
+        "authors": [
+          "Pinball Primer"
+        ],
+        "createdAt": 1755904241444,
+        "title": " Jungle Queen"
+      },
+      {
+        "game": {
+          "id": "0EV7UN88",
+          "name": "Jungle Queen"
+        },
+        "id": "uSQP4YrvZP",
+        "updatedAt": 1752343609425,
+        "youtubeId": "dxXHpLGQIaY",
+        "authors": [
+          "chuckwurt"
+        ],
+        "createdAt": 1752343598410,
+        "title": "Jungle Queen Pinball Minutorial"
+      },
+      {
+        "game": {
+          "id": "0EV7UN88",
+          "name": "Jungle Queen"
+        },
+        "id": "O4x76dA7lf",
+        "updatedAt": 1705708814791,
+        "youtubeId": "AbFOMWyU_eA",
+        "authors": [
+          "PAPA Pinball",
+          "Bowen Kerins"
+        ],
+        "createdAt": 1705708809219,
+        "title": "Jungle Queen Pinball Tutorial"
+      }
+    ],
+    "year": 1977,
+    "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=1340",
+    "designers": [
+      "Ed Krynski"
+    ],
+    "manufacturer": "Gottlieb",
+    "players": 4,
+    "theme": [
+      "Fantasy"
+    ],
+    "broken": false,
+    "updatedAt": 1798343123984,
+    "type": "EM"
   },
   {
     "name": "Scram!",
@@ -28769,6 +28808,24 @@
     ],
     "players": 4,
     "wheelArtFiles": [
+      {
+        "updatedAt": 1798283365599,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33982-metallica-master-of-puppets-wheel-original-2020/"
+          }
+        ],
+        "createdAt": 1798226546000,
+        "version": "",
+        "game": {
+          "id": "2byh2-U-",
+          "name": "Metallica - Master of Puppets"
+        },
+        "id": "dGnlqYwg80"
+      },
       {
         "id": "7HnSLqmqMt",
         "version": "1.0.0",
@@ -81019,8 +81076,8 @@
     "designers": []
   },
   {
-    "year": 2025,
-    "updatedAt": 1792136438576,
+    "year": 2020,
+    "updatedAt": 1798394181639,
     "topperFiles": [
       {
         "urls": [
@@ -81037,7 +81094,7 @@
         "id": "0_rLThSK2c",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81055,7 +81112,7 @@
         "id": "ApXQ-ToiUG",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81073,7 +81130,7 @@
         "id": "P7XQMtMUF4",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       }
     ],
@@ -81084,7 +81141,7 @@
         "id": "AOOr_s4id4",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "youtubeId": "6vgpfHUL4YM",
         "updatedAt": 1792323356873,
@@ -81100,13 +81157,52 @@
         "id": "v7sq9JUUz3",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "youtubeId": "T_P-yTxmk9U"
       }
     ],
     "broken": false,
     "tableFiles": [
+      {
+        "id": "p3hZLXWQLD",
+        "game": {
+          "id": "7lsNTneBfU",
+          "name": "Rush"
+        },
+        "updatedAt": 1798394181639,
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/34007-rush-le-24-vpmu/"
+          }
+        ],
+        "authors": [
+          "Drhotwing",
+          "MerlinRTP",
+          "Mason",
+          "Tombg",
+          "Muhaha",
+          "LoadedWeapon",
+          "Lovinity Hearts",
+          "Supergibson",
+          "Msaint30",
+          "r2z2",
+          "TreeFarmerCharlie",
+          "Merlin RTP",
+          "Masonm",
+          "RobbyKingPin"
+        ],
+        "version": "2.4",
+        "createdAt": 1798328135000,
+        "features": [
+          "MOD"
+        ],
+        "tableFormat": "VPX",
+        "parentId": "WLDTmruQ5a",
+        "comment": "VPMU MOD of Rush LE Tribute (Original 2025) by Drhotwing",
+        "edition": "Limited Edition",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/p3hZLXWQLD_1798393808705.webp"
+      },
       {
         "createdAt": 1792886400000,
         "features": [
@@ -81125,7 +81221,7 @@
           "Supergibson"
         ],
         "version": "2.0.2",
-        "updatedAt": 1792136438576,
+        "updatedAt": 1798393870927,
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/32514-rush-le-tribute-20/"
@@ -81134,10 +81230,11 @@
         "tableFormat": "VPX",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "comment": "Tribute to Rush Limited Edition (Stern 2022)",
-        "id": "WLDTmruQ5a"
+        "id": "WLDTmruQ5a",
+        "edition": "LE Tribute"
       }
     ],
     "b2sFiles": [
@@ -81157,7 +81254,7 @@
         ],
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "comment": "Pro",
         "features": [
@@ -81181,7 +81278,7 @@
         ],
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "comment": "Premium",
         "features": [
@@ -81205,7 +81302,7 @@
         ],
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "comment": "Limited Edition",
         "features": [
@@ -81229,7 +81326,7 @@
         ],
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "features": [
           "FullDMD"
@@ -81252,7 +81349,7 @@
         "id": "NbuM6SAsux",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81270,7 +81367,7 @@
         "id": "KHezgn-Nts",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81291,7 +81388,7 @@
         "id": "gczSzu2S2N",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81309,7 +81406,7 @@
         "id": "6Uv7Sv6AS2",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         },
         "createdAt": 1759530321000
       },
@@ -81328,11 +81425,11 @@
         "id": "0_lP1_Qy44",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       }
     ],
-    "lastCreatedAt": 1792886400000,
+    "lastCreatedAt": 1798328135000,
     "designers": [],
     "ruleFiles": [
       {
@@ -81350,7 +81447,7 @@
         "id": "VVpglwX9pJ",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       },
       {
@@ -81368,11 +81465,11 @@
         "id": "nvL33P_x7B",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       }
     ],
-    "manufacturer": "Original",
+    "manufacturer": "Stern",
     "mediaPackFiles": [
       {
         "urls": [
@@ -81389,17 +81486,18 @@
         "id": "Qt2Hn--XaO",
         "game": {
           "id": "7lsNTneBfU",
-          "name": "Rush LE Tribute"
+          "name": "Rush"
         }
       }
     ],
-    "name": "Rush LE Tribute",
+    "name": "Rush",
     "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/VcTUAn7bSU_1742898313982.webp",
     "theme": [
       "Music"
     ],
     "id": "7lsNTneBfU",
-    "type": "SS"
+    "type": "SS",
+    "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6846"
   },
   {
     "id": "7LvOom-w28",
@@ -90729,7 +90827,8 @@
   {
     "theme": [
       "Music",
-      "Rock n roll"
+      "Rock n roll",
+      "Licensed Theme"
     ],
     "pupPackFiles": [
       {
@@ -90741,8 +90840,8 @@
         ],
         "createdAt": 1792195374046,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90756,8 +90855,8 @@
       {
         "createdAt": 1752342482685,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "youtubeId": "6na106yYIVM",
         "id": "ieADTxBt7M",
@@ -90770,8 +90869,8 @@
       {
         "createdAt": 1705279459258,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "youtubeId": "U4uHZFGOhm0",
         "id": "_yH52NtV5D",
@@ -90785,8 +90884,8 @@
       {
         "createdAt": 1793072066670,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "id": "hsBirHdlIy",
         "updatedAt": 1793072066670,
@@ -90808,8 +90907,8 @@
         ],
         "createdAt": 1789156780000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90827,8 +90926,8 @@
         ],
         "createdAt": 1770173489000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90846,8 +90945,8 @@
         ],
         "createdAt": 1766336268000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90864,8 +90963,8 @@
         ],
         "createdAt": 1766335384000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90883,8 +90982,8 @@
         ],
         "createdAt": 1758395615000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90903,8 +91002,8 @@
         ],
         "createdAt": 1734048000000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -90919,8 +91018,8 @@
         "createdAt": 1766968658000,
         "comment": "Diamond Edition - Solid State Scoring",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "FullDMD"
@@ -90942,8 +91041,8 @@
         "createdAt": 1766968422000,
         "comment": "Diamond Edition - Solid State Scoring",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "2Screens"
@@ -90965,8 +91064,8 @@
         "createdAt": 1766607974000,
         "comment": "Gold Edition - Solid State Scoring",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "FullDMD"
@@ -90988,8 +91087,8 @@
         "createdAt": 1766607708000,
         "comment": "Gold Edition - Solid State Scoring",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "2Screens"
@@ -91011,8 +91110,8 @@
         "createdAt": 1766345808000,
         "comment": "Gold Edition",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "FullDMD"
@@ -91034,8 +91133,8 @@
         "createdAt": 1766345808000,
         "comment": "Diamond Edition",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "FullDMD"
@@ -91057,8 +91156,8 @@
         "createdAt": 1766345805000,
         "comment": "Diamond Edition",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "2Screens"
@@ -91080,8 +91179,8 @@
         "createdAt": 1766345802000,
         "comment": "Gold Edition",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "2Screens"
@@ -91110,8 +91209,8 @@
         ],
         "createdAt": 1766336959000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91128,8 +91227,8 @@
         ],
         "createdAt": 1794160044000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91138,7 +91237,7 @@
         ]
       }
     ],
-    "updatedAt": 1794195970258,
+    "updatedAt": 1798397605597,
     "name": "The Beatles",
     "topperFiles": [
       {
@@ -91150,8 +91249,8 @@
         ],
         "createdAt": 1766648152000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91168,8 +91267,8 @@
         ],
         "createdAt": 1618059306000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91180,11 +91279,45 @@
     ],
     "tableFiles": [
       {
+        "id": "XT3m-GcOG1",
+        "game": {
+          "id": "8p6whnul",
+          "name": "The Beatles"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33981-the-beatles-vpmu/"
+          }
+        ],
+        "updatedAt": 1798397514520,
+        "authors": [
+          "chaosslave51",
+          "Masonm",
+          "Burger",
+          "tabascoman77",
+          "EBisLit",
+          "ScottyWic",
+          "DaRdog"
+        ],
+        "version": "1.0",
+        "createdAt": 1798323555000,
+        "features": [
+          "MOD",
+          "VR",
+          "nFozzy",
+          "Fleep"
+        ],
+        "tableFormat": "VPX",
+        "parentId": "dr8FU0-12Q",
+        "comment": "VPU MOD of The Beatles (Stern 2018) by Masonm",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/XT3m-GcOG1_1798397458520.webp"
+      },
+      {
         "createdAt": 1766534400000,
         "comment": "VR version requires the Pup Pack",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
           "MOD",
@@ -91218,12 +91351,13 @@
       },
       {
         "createdAt": 1617746400000,
-        "comment": "Retheme of Seawitch",
+        "comment": "Retheme of Seawitch (Stern 1980)",
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "features": [
+          "Retheme",
           "Music",
           "incl. PuP",
           "incl. B2S",
@@ -91236,7 +91370,7 @@
         ],
         "version": "0.07",
         "id": "oO-Hofw7",
-        "updatedAt": 1770381805574,
+        "updatedAt": 1798397605597,
         "authors": [
           "ScottyWic"
         ],
@@ -91254,8 +91388,8 @@
         ],
         "createdAt": 1360108800000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91273,8 +91407,8 @@
         ],
         "createdAt": 1729555200000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91292,8 +91426,8 @@
         ],
         "createdAt": 1729555200000,
         "game": {
-          "name": "The Beatles",
-          "id": "8p6whnul"
+          "id": "8p6whnul",
+          "name": "The Beatles"
         },
         "urls": [
           {
@@ -91302,12 +91436,16 @@
         ]
       }
     ],
-    "designers": [],
+    "designers": [
+      "George Gomez"
+    ],
     "manufacturer": "Stern",
     "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/uRNj6XSM39_1766505510487.webp",
-    "lastCreatedAt": 1766534400000,
+    "lastCreatedAt": 1798323555000,
     "id": "8p6whnul",
-    "type": "SS"
+    "type": "SS",
+    "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6561",
+    "players": 4
   },
   {
     "id": "8Q9IKDXyPZ",
@@ -137831,7 +137969,7 @@
       }
     ],
     "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Es5rdSHm1X_1775122394151.webp",
-    "lastCreatedAt": 1704451013868,
+    "lastCreatedAt": 1798279762000,
     "id": "bwggWE8UrF",
     "topperFiles": [
       {
@@ -137910,6 +138048,34 @@
     "tableFiles": [
       {
         "tableFormat": "VPX",
+        "updatedAt": 1798297250682,
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/undefined_table_1666220695893.webp",
+        "authors": [
+          "Marty02",
+          "JPSalas"
+        ],
+        "id": "fWVDMQSE0p",
+        "version": "3.1",
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/11827-bond-60-th/"
+          }
+        ],
+        "features": [
+          "incl. B2S",
+          "incl. Art",
+          "no ROM"
+        ],
+        "createdAt": 1798279762000,
+        "game": {
+          "id": "bwggWE8UrF",
+          "name": "Bond 60th"
+        },
+        "edition": "",
+        "comment": "Based on James Bond 007 (Stern 2022)"
+      },
+      {
+        "tableFormat": "VPX",
         "updatedAt": 1775122465935,
         "parentId": "fWVDMQSE0p",
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/bwggWE8UrF_table_1704451083596.webp",
@@ -137937,34 +138103,6 @@
           "id": "bwggWE8UrF",
           "name": "Bond 60th"
         }
-      },
-      {
-        "tableFormat": "VPX",
-        "updatedAt": 1796141476459,
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/undefined_table_1666220695893.webp",
-        "authors": [
-          "Marty02",
-          "JPSalas"
-        ],
-        "id": "fWVDMQSE0p",
-        "version": "4.3",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/11827-bond-60-th/"
-          }
-        ],
-        "features": [
-          "incl. B2S",
-          "incl. Art",
-          "no ROM"
-        ],
-        "createdAt": 1671836400000,
-        "game": {
-          "id": "bwggWE8UrF",
-          "name": "Bond 60th"
-        },
-        "edition": "",
-        "comment": "Based on James Bond 007 (Stern 2022)"
       },
       {
         "tableFormat": "VPX",
@@ -138001,7 +138139,7 @@
       {
         "id": "HKJDsbbcnj",
         "version": "1.0",
-        "createdAt": 1743692949000,
+        "createdAt": 1743465600000,
         "updatedAt": 1743692949000,
         "authors": [
           "CarnyPriest"
@@ -138092,7 +138230,7 @@
       }
     ],
     "name": "Bond 60th",
-    "updatedAt": 1796141476459,
+    "updatedAt": 1798297250682,
     "wheelArtFiles": [
       {
         "authors": [
@@ -165712,6 +165850,24 @@
     ],
     "wheelArtFiles": [
       {
+        "updatedAt": 1798283365561,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33987-ghostbusters-limited-edition-wheel/"
+          }
+        ],
+        "createdAt": 1798227001000,
+        "version": "",
+        "game": {
+          "id": "DY3wUlic",
+          "name": "Ghostbusters (Limited Edition)"
+        },
+        "id": "ZP6YcDD13g"
+      },
+      {
         "createdAt": 1789156780000,
         "id": "qmrUlSXjk7",
         "version": "1.0",
@@ -166038,7 +166194,7 @@
     "broken": false,
     "mediaPackFiles": [
       {
-        "createdAt": 1703635200000,
+        "createdAt": 1735257600000,
         "id": "xuwetCcC1F",
         "version": "1.6",
         "game": {
@@ -205652,11 +205808,12 @@
       {
         "id": "38mRb1fybA",
         "createdAt": 1656364252909,
-        "updatedAt": 1656364262995,
+        "updatedAt": 1798364597393,
         "version": "1.0",
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/8546-cactus-canyon-continued-bally-1998-topper-video-wheels/"
+            "url": "https://vpuniverse.com/files/file/8546-cactus-canyon-continued-bally-1998-topper-video-wheels/",
+            "broken": true
           }
         ],
         "authors": [
@@ -205689,57 +205846,12 @@
     "MPU": "Williams WPC-95",
     "id": "gBpX0hxi",
     "name": "Cactus Canyon Continued",
-    "updatedAt": 1793334318563,
+    "updatedAt": 1798364569555,
     "designers": [
       "Tom Kopera",
       "Matt Coriale"
     ],
     "b2sFiles": [
-      {
-        "comment": "Cactus Canyon + CC Continued",
-        "id": "FtKtZgRduK",
-        "features": [
-          "3Screens",
-          "2Screens"
-        ],
-        "createdAt": 1640822400000,
-        "updatedAt": 1710278265294,
-        "version": "1.0",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/FtKtZgRduK_1710278093736.webp",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/8581-cactus-canyon-cc-continued-23-scr-bally-1998-b2s-backglass/",
-            "broken": true
-          }
-        ],
-        "authors": [
-          "HiRez00"
-        ],
-        "game": {
-          "id": "gBpX0hxi",
-          "name": "Cactus Canyon Continued"
-        }
-      },
-      {
-        "id": "c7uc02P6",
-        "createdAt": 1465689600000,
-        "updatedAt": 1710278215381,
-        "version": "1.0",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/cabdfb1d7373e03711a4702e5eaa86a9_b2s_1638093705225.webp",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/4191-cactus-canyon-continued-bally-1998/"
-          }
-        ],
-        "authors": [
-          "Wildman",
-          "Ninuzzu"
-        ],
-        "game": {
-          "id": "gBpX0hxi",
-          "name": "Cactus Canyon Continued"
-        }
-      },
       {
         "comment": "Alternate",
         "id": "YbvGusexgX",
@@ -205762,6 +205874,54 @@
           "id": "gBpX0hxi",
           "name": "Cactus Canyon Continued"
         }
+      },
+      {
+        "comment": "Cactus Canyon + CC Continued",
+        "id": "FtKtZgRduK",
+        "features": [
+          "2Screens",
+          "3Screens"
+        ],
+        "createdAt": 1640822400000,
+        "updatedAt": 1798364575062,
+        "version": "1.0",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/FtKtZgRduK_1710278093736.webp",
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/8581-cactus-canyon-cc-continued-23-scr-bally-1998-b2s-backglass/",
+            "broken": true
+          }
+        ],
+        "authors": [
+          "HiRez00"
+        ],
+        "game": {
+          "id": "gBpX0hxi",
+          "name": "Cactus Canyon Continued"
+        }
+      },
+      {
+        "id": "c7uc02P6",
+        "createdAt": 1465689600000,
+        "updatedAt": 1798364579548,
+        "version": "1.0",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/cabdfb1d7373e03711a4702e5eaa86a9_b2s_1638093705225.webp",
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/4191-cactus-canyon-continued-bally-1998/"
+          }
+        ],
+        "authors": [
+          "Wildman",
+          "Ninuzzu"
+        ],
+        "game": {
+          "id": "gBpX0hxi",
+          "name": "Cactus Canyon Continued"
+        },
+        "features": [
+          "2Screens"
+        ]
       }
     ],
     "players": 4,
@@ -205797,12 +205957,11 @@
           "id": "gBpX0hxi",
           "name": "Cactus Canyon Continued"
         },
-        "comment": "Cabinet MOD. Requires VPU Patcher System and original table!",
+        "comment": "Cabinet patch. Requires VPU Patcher System and original table!",
         "version": "1.0.0",
         "parentId": "ZgnyWyHG",
         "features": [
-          "VPU Patch",
-          "MOD"
+          "VPU Patch"
         ],
         "createdAt": 1730505600000,
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/xbfPxrLWSV_1730671629955.webp",
@@ -205829,14 +205988,14 @@
             "url": "https://vpuniverse.com/files/file/22139-cactus-canyon-cabinet-mod/"
           }
         ],
-        "updatedAt": 1792992688446
+        "updatedAt": 1798364556555
       },
       {
         "game": {
           "id": "gBpX0hxi",
           "name": "Cactus Canyon Continued"
         },
-        "comment": "VPin Workshop Mod",
+        "comment": "VPin Workshop MOD",
         "version": "1.1",
         "parentId": "R0tbYz3t",
         "features": [
@@ -205873,7 +206032,7 @@
             "url": "https://vpuniverse.com/files/file/6267-cactus-canyon-continued-bally-1998-vpw-mod/"
           }
         ],
-        "updatedAt": 1662402603685
+        "updatedAt": 1798364569555
       },
       {
         "game": {
@@ -205904,17 +206063,19 @@
     ],
     "wheelArtFiles": [
       {
-        "id": "HYPSzL4d",
+        "comment": "Diagonal",
+        "id": "bJmtyO5sJ0",
+        "createdAt": 1792313882000,
+        "updatedAt": 1793334318562,
+        "version": "1.0",
         "urls": [
           {
-            "url": "https://mega.nz/#F!p3hREDgB!pEWMJvVQ7t3Sv_TmrxdU-w!52AzHIDR"
+            "url": "https://vpuniverse.com/files/file/32594-cactus-canyon-continued-original-2019/"
           }
         ],
         "authors": [
-          "Calium"
+          "vortex73"
         ],
-        "version": "1.0",
-        "updatedAt": 1517439600000,
         "game": {
           "id": "gBpX0hxi",
           "name": "Cactus Canyon Continued"
@@ -205940,19 +206101,17 @@
         }
       },
       {
-        "comment": "Diagonal",
-        "id": "bJmtyO5sJ0",
-        "createdAt": 1792313882000,
-        "updatedAt": 1793334318562,
-        "version": "1.0",
+        "id": "HYPSzL4d",
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/32594-cactus-canyon-continued-original-2019/"
+            "url": "https://mega.nz/#F!p3hREDgB!pEWMJvVQ7t3Sv_TmrxdU-w!52AzHIDR"
           }
         ],
         "authors": [
-          "vortex73"
+          "Calium"
         ],
+        "version": "1.0",
+        "updatedAt": 1517439600000,
         "game": {
           "id": "gBpX0hxi",
           "name": "Cactus Canyon Continued"
@@ -267248,6 +267407,66 @@
     ]
   },
   {
+    "id": "J_36aDf9Rv",
+    "updatedAt": 1798297624724,
+    "manufacturer": "Stern",
+    "name": "Avengers Infinity Quest",
+    "year": 2020,
+    "tableFiles": [
+      {
+        "updatedAt": 1798297624724,
+        "authors": [
+          "Armyusde"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33928-avengers-infinity-quest-le-stern-2020-vr-room/"
+          }
+        ],
+        "createdAt": 1798051895000,
+        "version": "1.0",
+        "features": [
+          "MR",
+          "VR"
+        ],
+        "game": {
+          "id": "J_36aDf9Rv",
+          "name": "Avengers Infinity Quest"
+        },
+        "id": "Xo7Bnd1eNC",
+        "comment": "",
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/Xo7Bnd1eNC_1798297541502.webp",
+        "edition": "Limited Edition"
+      }
+    ],
+    "theme": [],
+    "designers": [],
+    "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6756",
+    "lastCreatedAt": 1798051895000,
+    "mediaPackFiles": [
+      {
+        "id": "wXkYCZQLhz",
+        "createdAt": 1766448000000,
+        "updatedAt": 1798395530162,
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/27953-the-avengers-infinity-quest-hpmp/",
+            "broken": false
+          }
+        ],
+        "authors": [
+          "CarnyPriest"
+        ],
+        "version": "1.0",
+        "game": {
+          "id": "J_36aDf9Rv",
+          "name": "Avengers Infinity Quest"
+        }
+      }
+    ]
+  },
+  {
     "name": "Linkin Park",
     "id": "K-A0dC67",
     "manufacturer": "Original",
@@ -267610,7 +267829,7 @@
       "Superheroes"
     ],
     "year": 2018,
-    "lastCreatedAt": 1665532800000,
+    "lastCreatedAt": 1797945620000,
     "broken": false,
     "name": "Deadpool",
     "mediaPackFiles": [
@@ -267633,7 +267852,7 @@
         "id": "gNNuAYC3B5"
       }
     ],
-    "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/K3qwGUCAYu_b2s_1690981513999.webp",
+    "imgUrl": "",
     "b2sFiles": [
       {
         "authors": [
@@ -267645,20 +267864,55 @@
           }
         ],
         "id": "O8sqFwnKgm",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/O8sqFwnKgm_1792877098.webp",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/O8sqFwnKgm_1798399880116.webp",
         "features": [
           "2Screens"
         ],
-        "updatedAt": 1792877070581,
-        "version": "1",
+        "updatedAt": 1798399882917,
+        "version": "1.0",
         "game": {
           "id": "K3qwGUCAYu",
           "name": "Deadpool"
         },
-        "createdAt": 1640860920000
+        "createdAt": 1640860920000,
+        "comment": "Pro & Premium"
       }
     ],
     "tableFiles": [
+      {
+        "updatedAt": 1798308583703,
+        "authors": [
+          "DaRdog81",
+          "JPSalas",
+          "EBisLit",
+          "JLouLoulou",
+          "Vbousquet",
+          "Thalamus",
+          "OneSharpEdge",
+          "Outhere",
+          "Leon1638"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33910-deadpool-stern-2018-vpmu-jps-deadpool/"
+          }
+        ],
+        "createdAt": 1797945620000,
+        "version": "1.0",
+        "features": [
+          "MOD",
+          "VR"
+        ],
+        "game": {
+          "id": "K3qwGUCAYu",
+          "name": "Deadpool"
+        },
+        "id": "6USGl3xmtG",
+        "tableFormat": "VPX",
+        "parentId": "FsGFGZC_",
+        "comment": "VPMU MOD of JP's Deadpool (Original 2021) by JPSalas",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/6USGl3xmtG_1798308536610.webp"
+      },
       {
         "authors": [
           "Granit"
@@ -267677,7 +267931,8 @@
           "id": "K3qwGUCAYu",
           "name": "Deadpool"
         },
-        "createdAt": 1665532800000
+        "createdAt": 1665532800000,
+        "features": []
       },
       {
         "authors": [
@@ -267702,7 +267957,8 @@
           "id": "K3qwGUCAYu",
           "name": "Deadpool"
         },
-        "createdAt": 1662508800000
+        "createdAt": 1662508800000,
+        "features": []
       }
     ],
     "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6558",
@@ -267710,10 +267966,28 @@
     "designers": [
       "George Gomez"
     ],
-    "updatedAt": 1798034646717,
+    "updatedAt": 1798308583703,
     "type": "SS",
     "id": "K3qwGUCAYu",
     "wheelArtFiles": [
+      {
+        "game": {
+          "id": "K3qwGUCAYu",
+          "name": "Deadpool"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33899-deadpool-stern-spike-wheels/"
+          }
+        ],
+        "createdAt": 1797800502000,
+        "authors": [
+          "Davadruix"
+        ],
+        "updatedAt": 1798034646717,
+        "version": "1.0",
+        "id": "IjgpZnQ76N"
+      },
       {
         "version": "1.1",
         "game": {
@@ -267772,24 +268046,6 @@
         "id": "lRwevGunID"
       },
       {
-        "game": {
-          "id": "K3qwGUCAYu",
-          "name": "Deadpool"
-        },
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/25867-deadpool-stern-2018/"
-          }
-        ],
-        "createdAt": 1752019200000,
-        "authors": [
-          "Vignatti"
-        ],
-        "updatedAt": 1753004901149,
-        "version": "1.0.0",
-        "id": "X6jHY19ES9"
-      },
-      {
         "version": "2.0",
         "game": {
           "id": "K3qwGUCAYu",
@@ -267815,16 +268071,16 @@
         },
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/33899-deadpool-stern-spike-wheels/"
+            "url": "https://vpuniverse.com/files/file/25867-deadpool-stern-2018/"
           }
         ],
-        "createdAt": 1797800502000,
+        "createdAt": 1752019200000,
         "authors": [
-          "Davadruix"
+          "Vignatti"
         ],
-        "updatedAt": 1798034646717,
-        "version": "1.0",
-        "id": "IjgpZnQ76N"
+        "updatedAt": 1753004901149,
+        "version": "1.0.0",
+        "id": "X6jHY19ES9"
       }
     ],
     "pupPackFiles": [
@@ -285681,7 +285937,8 @@
   {
     "theme": [
       "Licensed Theme",
-      "Dinosaurs"
+      "Dinosaurs",
+      "Movie"
     ],
     "id": "lh3s4H86rh",
     "tableFiles": [
@@ -285697,8 +285954,8 @@
           "HauntFreaks"
         ],
         "game": {
-          "name": "Jurassic Park",
-          "id": "lh3s4H86rh"
+          "id": "lh3s4H86rh",
+          "name": "Jurassic Park"
         },
         "comment": "VPMU",
         "updatedAt": 1798207890000,
@@ -285731,7 +285988,28 @@
     "designers": [
       "Keith Elwin"
     ],
-    "createdAt": 1797642171795
+    "createdAt": 1797642171795,
+    "mediaPackFiles": [
+      {
+        "id": "Hz8j1ZlJO1",
+        "createdAt": 1718064000000,
+        "updatedAt": 1798395730827,
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/20494-jurassic-park-stern-2019-hpmp/",
+            "broken": false
+          }
+        ],
+        "authors": [
+          "CarnyPriest"
+        ],
+        "version": "1.0",
+        "game": {
+          "id": "lh3s4H86rh",
+          "name": "Jurassic Park"
+        }
+      }
+    ]
   },
   {
     "b2sFiles": [
@@ -300329,380 +300607,674 @@
     "lastCreatedAt": 1655525880000
   },
   {
-    "designers": [
-      "Pat Lawlor"
-    ],
-    "romFiles": [
+    "altColorFiles": [
       {
-        "urls": [
-          {
-            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=317"
-          }
-        ],
+        "version": "1.0.0",
+        "createdAt": 1769904000000,
+        "id": "jwXC_1pvvj",
+        "type": "Serum",
+        "fileName": "ripleys.cROMc",
         "authors": [
-          "Destruk"
+          "Flarben"
         ],
-        "createdAt": 1359331200000,
-        "updatedAt": 1793071629707,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "H55zvdt4",
-        "version": "ripleys"
-      },
-      {
-        "comment": "Spanish",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/1307-ripleyslzip/"
-          }
-        ],
-        "authors": [
-          "VPUStaff"
-        ],
-        "createdAt": 1355529600000,
-        "updatedAt": 1708672990489,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "QZ8gXsco8C",
-        "version": "ripleysl"
-      },
-      {
-        "comment": "Italian",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/1978-ripleysizip/"
-          }
-        ],
-        "authors": [
-          "VPUStaff"
-        ],
-        "createdAt": 1355529600000,
-        "updatedAt": 1708672924442,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "NTqF7gkh9f",
-        "version": "ripleysi"
-      },
-      {
-        "comment": "German",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/883-ripleysgzip/"
-          }
-        ],
-        "authors": [
-          "VPUStaff"
-        ],
-        "createdAt": 1355529600000,
-        "updatedAt": 1708672864749,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "X4xxpUiit3",
-        "version": "ripleysg"
-      },
-      {
-        "comment": "French",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/1941-ripleysfzip/"
-          }
-        ],
-        "authors": [
-          "VPUStaff"
-        ],
-        "createdAt": 1355529600000,
-        "updatedAt": 1708672796424,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "dkliz9Ku1Z",
-        "version": "ripleysf"
-      },
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/734-ripleyszip/"
-          }
-        ],
-        "authors": [
-          "VPUStaff"
-        ],
-        "createdAt": 1355529600000,
-        "updatedAt": 1708672695597,
+        "comment": "New cROMc format. DMDext 2.4.0 and latest VPinMame required.",
+        "updatedAt": 1770031258006,
+        "folder": "ripleys",
         "game": {
           "name": "Ripley's Believe it or Not!",
           "id": "MBiAY_Tg"
         },
-        "id": "sszNQ7xDAJ",
-        "version": "ripleys"
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/28595-ripleys-believe-it-or-not%C2%AEstern-2004/"
+          }
+        ]
+      },
+      {
+        "version": "1.0.1",
+        "createdAt": 1584403200000,
+        "id": "HiyzrJHI",
+        "type": "Pin2DMD",
+        "fileName": "ripleysf",
+        "authors": [
+          "Vbobrusev"
+        ],
+        "comment": "16 colors",
+        "updatedAt": 1770031247807,
+        "folder": "pin2dmd.pal",
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://montetoncab.fr/leslipdejoane/Pincab/Medias/VPX/rom_color_pour_VPX_4_et_16_couleurs/DMD_Colorisee_patche/DMD_Colorise_16_color/Rypleysf/ripleysf/"
+          }
+        ]
       }
+    ],
+    "year": 2004,
+    "manufacturer": "Stern",
+    "theme": [
+      "Licensed Theme",
+      "Exploration",
+      "Adventure"
     ],
     "mediaPackFiles": [
       {
-        "id": "uB5NcEq6",
-        "authors": [
-          "Bitupset"
-        ],
         "updatedAt": 1290639600000,
-        "version": "1.0.0",
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
         "urls": [
           {
             "url": "https://www.vpforums.org/index.php?app=downloads&showfile=4404"
           }
         ],
+        "authors": [
+          "Bitupset"
+        ],
+        "version": "1.0.0",
+        "id": "uB5NcEq6"
+      }
+    ],
+    "broken": false,
+    "b2sFiles": [
+      {
+        "version": "4.0",
+        "createdAt": 1752537600000,
+        "features": [
+          "FullDMD"
+        ],
+        "id": "z3tmoQbcUo",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/z3tmoQbcUo_1752678648364.webp",
+        "authors": [
+          "HauntFreaks"
+        ],
+        "comment": "",
+        "updatedAt": 1752678650662,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/10969-ripleys-believe-it-or-not-stern-2003-b2b-with-full-dmd/"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "createdAt": 1647130824315,
+        "id": "Ns4SGxt16W",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927813.webp",
+        "authors": [
+          "HiRez00"
+        ],
+        "updatedAt": 1647130835651,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
-        }
-      }
-    ],
-    "year": 2004,
-    "name": "Ripley's Believe it or Not!",
-    "altSoundFiles": [
-      {
-        "id": "zS3MGOS5",
-        "authors": [
-          "Gerald"
-        ],
-        "updatedAt": 1497909600000,
-        "version": "1.0.0",
+        },
         "urls": [
           {
-            "url": "https://pinsound-community.org/forum/index.php?/files/file/201-ripleys_believe_it_or_not_original/"
+            "broken": true,
+            "url": "https://vpuniverse.com/files/file/5861-ripleys-believe-it-or-not-rbion-stern-2003-authentic-b2s-backglass/"
           }
+        ]
+      },
+      {
+        "version": "2.0",
+        "id": "ktyjU-4Y",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927307.webp",
+        "authors": [
+          "Wildman"
         ],
+        "updatedAt": 1647130793119,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/5067-ripleys-believe-it-or-not-stern-2003/"
+          }
+        ]
+      },
+      {
+        "version": "1.0",
+        "createdAt": 1795196150000,
+        "features": [
+          "2Screens"
+        ],
+        "id": "xdMKfHIOVB",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/xdMKfHIOVB_1795327256.webp",
+        "authors": [
+          "Brescoudos"
+        ],
+        "updatedAt": 1795327252671,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33213-ripleys-believe-it-or-not-stern-2004-b2s-2-screens/"
+          }
+        ]
+      }
+    ],
+    "lastCreatedAt": 1798248024000,
+    "type": "SS",
+    "designers": [
+      "Pat Lawlor"
+    ],
+    "MPU": "Stern Whitestar (modified)",
+    "id": "MBiAY_Tg",
+    "players": 4,
+    "tutorialFiles": [
+      {
+        "youtubeId": "TRZ7RO2mvNY",
+        "createdAt": 1774733645456,
+        "id": "SPZkyf50Q5",
+        "title": "Ripley's Believe it or Not! pinball gameplay + commentary",
+        "authors": [
+          "AKM's Pinball Videos"
+        ],
+        "updatedAt": 1774733645456,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://www.youtube.com/watch?v=TRZ7RO2mvNY&list=PLcGmf6V32esB21BPVOBNiYCIp5q7mglPu&index=42"
+          }
+        ]
+      },
+      {
+        "youtubeId": "bEf1HI2GQH8",
+        "createdAt": 1709460915568,
+        "id": "rJEul_LwK9",
+        "url": "https://vpuniverse.com/files/file/18864-ripleys-believe-it-or-not-stern-2004-vpx-instruction-video/",
+        "title": "Ripley's Believe It or Not! (Stern 2004) - VPX Instruction Video",
+        "authors": [
+          "Kongedam",
+          "Odradek"
+        ],
+        "updatedAt": 1733861496386,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         }
       },
       {
-        "comment": "German",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/18587-ripleys-believe-it-or-not%C2%AE-2004-stern-german-gyros/"
-          }
-        ],
+        "youtubeId": "ghtDxTljex8",
+        "createdAt": 1705710645764,
+        "id": "kpjLxrZs1E",
+        "title": "Ripley's Believe it or Not Pinball Tutorial",
         "authors": [
-          "Blahblah"
+          "PAPA Pinball",
+          "Bowen Kerins"
         ],
-        "createdAt": 1712564751000,
-        "updatedAt": 1792303090802,
+        "updatedAt": 1705710661143,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
-        },
-        "id": "v84iMy6fYF",
-        "version": "1"
+        }
+      },
+      {
+        "youtubeId": "3StbOeBh888",
+        "createdAt": 1473420600000,
+        "id": "P68gxaSv04",
+        "title": "Ripley's Believe it or Not pinball machine gameplay + commentary (Stern, 2004)",
+        "authors": [
+          "AKM's Pinball Videos"
+        ],
+        "updatedAt": 1791948025286,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        }
+      },
+      {
+        "createdAt": 1792288433555,
+        "id": "ervqZyTKzL",
+        "url": "https://pinballprimer.github.io/ripleys_GRWyB.html",
+        "title": "Ripley's Believe It or Not! (Stern Pinball 2004)",
+        "authors": [
+          "Pinball Primer"
+        ],
+        "updatedAt": 1792288433555,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        }
       }
     ],
-    "MPU": "Stern Whitestar (modified)",
-    "updatedAt": 1795327256902,
-    "id": "MBiAY_Tg",
     "topperFiles": [
       {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/21152-ripleys-believe-it-or-not-stern-2004-topper-video/"
-          }
-        ],
+        "version": "1.0",
+        "createdAt": 1722211200000,
+        "id": "qeFzl5GA79",
         "authors": [
           "Purcho"
         ],
-        "createdAt": 1722211200000,
         "updatedAt": 1722269767801,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         },
-        "id": "qeFzl5GA79",
-        "version": "1.0"
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/21152-ripleys-believe-it-or-not-stern-2004-topper-video/"
+          }
+        ]
       },
       {
+        "version": "1.0",
+        "createdAt": 1703785816888,
+        "id": "qGrcV3EDIn",
+        "authors": [
+          "SergioSouza"
+        ],
+        "updatedAt": 1703785821482,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/16788-ripleys-believe-it-or-not-v%C3%ADdeo-topper/"
           }
-        ],
-        "authors": [
-          "SergioSouza"
-        ],
-        "createdAt": 1703785816888,
-        "updatedAt": 1703785821482,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "qGrcV3EDIn",
-        "version": "1.0"
+        ]
       },
       {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/10268-ripleys-believe-it-or-not-stern-2004-topper-video/"
-          }
-        ],
+        "version": "1.0",
+        "createdAt": 1656191135223,
+        "id": "qFSBYioI45",
         "authors": [
           "Guet35"
         ],
-        "createdAt": 1656191135223,
         "updatedAt": 1656191141217,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         },
-        "id": "qFSBYioI45",
-        "version": "1.0"
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/10268-ripleys-believe-it-or-not-stern-2004-topper-video/"
+          }
+        ]
       },
       {
+        "version": "1.6.6",
+        "createdAt": 1547337600000,
+        "id": "n6rfCLRN",
+        "authors": [
+          "Bambi Plattfuss"
+        ],
+        "updatedAt": 1710583054457,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/4749-topper-videos/"
           }
-        ],
-        "authors": [
-          "Bambi Plattfuss"
-        ],
-        "createdAt": 1547337600000,
-        "updatedAt": 1710583054457,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "n6rfCLRN",
-        "version": "1.6.6"
+        ]
       },
       {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/32469-ripleys-believe-it-or-not-stern-2004-topper-video/"
-          }
-        ],
+        "version": "1.0.0",
+        "createdAt": 1791635486000,
+        "id": "S5oCAIsIgp",
         "authors": [
           "AnTiBoDy"
         ],
-        "createdAt": 1791635486000,
         "updatedAt": 1791682939227,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         },
-        "id": "S5oCAIsIgp",
-        "version": "1.0.0"
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/32469-ripleys-believe-it-or-not-stern-2004-topper-video/"
+          }
+        ]
       },
       {
+        "version": "1.0.0",
+        "createdAt": 1791712296000,
+        "id": "e090OEmTKz",
+        "authors": [
+          "Purcho"
+        ],
+        "updatedAt": 1791739275034,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/32482-ripleys-believe-it-or-not-stern-2004-topper-video/"
           }
-        ],
-        "authors": [
-          "Purcho"
-        ],
-        "createdAt": 1791712296000,
-        "updatedAt": 1791739275034,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "e090OEmTKz",
-        "version": "1.0.0"
+        ]
       }
     ],
-    "players": 4,
+    "povFiles": [
+      {
+        "updatedAt": 1563141600000,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://bit.ly/POVs_RaJo"
+          }
+        ],
+        "authors": [
+          "RajoJoey"
+        ],
+        "version": "1.0",
+        "id": "gBtbB-oI"
+      }
+    ],
     "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=4917",
-    "ruleFiles": [
+    "altSoundFiles": [
       {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/20564-ripleys-believe-it-or-not-stern-2004-instruction-card/"
-          }
-        ],
-        "authors": [
-          "Cheese3075"
-        ],
-        "createdAt": 1718582400000,
-        "updatedAt": 1731066452007,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "NQoLeEjTUs",
-        "version": "1.0.0"
-      },
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/18496-ripleys-believe-it-or-not-stern-2004-instruction-card/"
-          }
-        ],
-        "authors": [
-          "FrankEnstein"
-        ],
-        "createdAt": 1707782400000,
-        "updatedAt": 1707914907521,
+        "updatedAt": 1497909600000,
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         },
-        "id": "jSvA8rCK18",
-        "version": "1.0.0"
-      },
-      {
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/32041-ripleys-believe-it-or-not-stern-2004-instruction-card-rules-ripleys/"
+            "url": "https://pinsound-community.org/forum/index.php?/files/file/201-ripleys_believe_it_or_not_original/"
           }
         ],
         "authors": [
-          "kilazz"
+          "Gerald"
         ],
-        "createdAt": 1790027583000,
-        "updatedAt": 1791696001125,
+        "version": "1.0.0",
+        "id": "zS3MGOS5"
+      },
+      {
+        "version": "1",
+        "createdAt": 1712564751000,
+        "id": "v84iMy6fYF",
+        "authors": [
+          "Blahblah"
+        ],
+        "comment": "German",
+        "updatedAt": 1792303090802,
         "game": {
           "name": "Ripley's Believe it or Not!",
           "id": "MBiAY_Tg"
         },
-        "id": "_eJ5mZTRIS",
-        "version": "1.0.0"
-      },
-      {
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/32992-ripleys-believe-it-or-not-stern-2003-table-rules/"
+            "url": "https://vpuniverse.com/files/file/18587-ripleys-believe-it-or-not%C2%AE-2004-stern-german-gyros/"
           }
-        ],
-        "authors": [
-          "Skully63"
-        ],
-        "createdAt": 1794037434000,
-        "updatedAt": 1794110601029,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "2dKdMCsE8n",
-        "version": "1.0"
+        ]
       }
     ],
-    "broken": false,
-    "lastCreatedAt": 1794773220000,
+    "wheelArtFiles": [
+      {
+        "version": "1.0.0 (Animated)",
+        "createdAt": 1744070400000,
+        "id": "-7Da6BA_mE",
+        "authors": [
+          "Sharkman68"
+        ],
+        "updatedAt": 1749380207900,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/24811-ripley-believe-it-or-not-animated/"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "createdAt": 1643587200000,
+        "id": "2cmc1sBu",
+        "authors": [
+          "Jlog06"
+        ],
+        "updatedAt": 1711110483933,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/8993-pinup-system-wheel-ripleys-believe-it-or-not/"
+          }
+        ]
+      },
+      {
+        "updatedAt": 1517439600000,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://mega.nz/#F!p3hREDgB!pEWMJvVQ7t3Sv_TmrxdU-w!52AzHIDR"
+          }
+        ],
+        "authors": [
+          "Calium"
+        ],
+        "version": "1.0",
+        "id": "vW6D0mKP"
+      },
+      {
+        "version": "1.0",
+        "createdAt": 1789156780000,
+        "id": "lRDbZIcCdu",
+        "authors": [
+          "Blackval"
+        ],
+        "comment": "Wheel Mega Pack",
+        "updatedAt": 1793333962428,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/31875-any/"
+          }
+        ]
+      },
+      {
+        "version": "1.0",
+        "createdAt": 1792060036000,
+        "id": "V_pAS-5st6",
+        "authors": [
+          "vortex73"
+        ],
+        "comment": "Diagonal",
+        "updatedAt": 1793334359662,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/32552-ripleys-believe-it-or-not-stern-2004-diagonale-style-wheel/"
+          }
+        ]
+      },
+      {
+        "version": "2.0",
+        "createdAt": 1761080637000,
+        "id": "PPi2lk6q-m",
+        "authors": [
+          "Rickochet"
+        ],
+        "comment": "Animated Glass Orb",
+        "updatedAt": 1793335044346,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/26150-ripleys-believe-it-or-not-animated-glass-orb/"
+          }
+        ]
+      },
+      {
+        "version": "1.0",
+        "createdAt": 1793321630000,
+        "id": "GvSRCpRysn",
+        "authors": [
+          "peterparker1jr"
+        ],
+        "updatedAt": 1793499786168,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/32836-ripleys-believe-it-or-not-stern-2003/"
+          }
+        ]
+      }
+    ],
+    "romFiles": [
+      {
+        "version": "ripleys",
+        "createdAt": 1359331200000,
+        "id": "H55zvdt4",
+        "authors": [
+          "Destruk"
+        ],
+        "updatedAt": 1793071629707,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=317"
+          }
+        ]
+      },
+      {
+        "version": "ripleysl",
+        "createdAt": 1355529600000,
+        "id": "QZ8gXsco8C",
+        "authors": [
+          "VPUStaff"
+        ],
+        "comment": "Spanish",
+        "updatedAt": 1708672990489,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/1307-ripleyslzip/"
+          }
+        ]
+      },
+      {
+        "version": "ripleysi",
+        "createdAt": 1355529600000,
+        "id": "NTqF7gkh9f",
+        "authors": [
+          "VPUStaff"
+        ],
+        "comment": "Italian",
+        "updatedAt": 1708672924442,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/1978-ripleysizip/"
+          }
+        ]
+      },
+      {
+        "version": "ripleysg",
+        "createdAt": 1355529600000,
+        "id": "X4xxpUiit3",
+        "authors": [
+          "VPUStaff"
+        ],
+        "comment": "German",
+        "updatedAt": 1708672864749,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/883-ripleysgzip/"
+          }
+        ]
+      },
+      {
+        "version": "ripleysf",
+        "createdAt": 1355529600000,
+        "id": "dkliz9Ku1Z",
+        "authors": [
+          "VPUStaff"
+        ],
+        "comment": "French",
+        "updatedAt": 1708672796424,
+        "game": {
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/1941-ripleysfzip/"
+          }
+        ]
+      },
+      {
+        "version": "ripleys",
+        "createdAt": 1355529600000,
+        "id": "sszNQ7xDAJ",
+        "authors": [
+          "VPUStaff"
+        ],
+        "updatedAt": 1708672695597,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/734-ripleyszip/"
+          }
+        ]
+      }
+    ],
     "tableFiles": [
       {
-        "urls": [
-          {
-            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=13043"
-          }
+        "version": "7.0",
+        "createdAt": 1794773220000,
+        "id": "_N9Usy6Q",
+        "features": [
+          "SSF",
+          "LUT"
         ],
+        "tableFormat": "VPX",
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_table_1669806128801.webp",
         "authors": [
           "JPSalas",
@@ -300711,27 +301283,29 @@
           "Leo",
           "Rothbauerw"
         ],
-        "createdAt": 1794773220000,
-        "features": [
-          "SSF",
-          "LUT"
-        ],
         "updatedAt": 1794897652543,
-        "tableFormat": "VPX",
         "game": {
           "id": "MBiAY_Tg",
           "name": "Ripley's Believe it or Not!"
         },
-        "id": "_N9Usy6Q",
-        "version": "7.0"
-      },
-      {
-        "comment": "VPW MOD",
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/18488-ripleys-believe-it-or-not-stern-2004-vpw-mod/"
+            "url": "https://www.vpforums.org/index.php?app=downloads&showfile=13043"
           }
+        ]
+      },
+      {
+        "version": "1.3",
+        "createdAt": 1752710400000,
+        "id": "K9My93lAbN",
+        "features": [
+          "MOD",
+          "Hybrid",
+          "VR",
+          "nFozzy",
+          "Fleep"
         ],
+        "tableFormat": "VPX",
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/K9My93lAbN_1707766586351.webp",
         "authors": [
           "VPW",
@@ -300753,433 +301327,186 @@
           "JPSalas",
           "Dielated"
         ],
-        "createdAt": 1752710400000,
-        "features": [
-          "MOD",
-          "Hybrid",
-          "VR",
-          "nFozzy",
-          "Fleep"
-        ],
+        "comment": "VPW MOD",
         "updatedAt": 1752775382843,
-        "tableFormat": "VPX",
         "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
         },
-        "id": "K9My93lAbN",
-        "version": "1.3"
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/18488-ripleys-believe-it-or-not-stern-2004-vpw-mod/"
+          }
+        ]
       },
       {
-        "comment": "FSS (Full Single Screen) MOD",
+        "version": "3.0.1-2.1",
+        "createdAt": 1605049200000,
+        "id": "l2TDuILC",
+        "features": [
+          "FSS",
+          "MOD"
+        ],
+        "tableFormat": "VPX",
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_table_1687306640589.webp",
         "authors": [
           "Morttis",
           "Arconovum",
           "JPSalas"
         ],
-        "createdAt": 1605049200000,
-        "features": [
-          "FSS",
-          "MOD"
-        ],
+        "comment": "FSS (Full Single Screen) MOD",
         "updatedAt": 1687306631866,
-        "tableFormat": "VPX",
         "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "l2TDuILC",
-        "version": "3.0.1-2.1"
+          "name": "Ripley's Believe it or Not!",
+          "id": "MBiAY_Tg"
+        }
       },
       {
-        "comment": "Detail MOD",
+        "version": "1.0.3",
+        "createdAt": 1526680800000,
+        "id": "UOa7DIIA",
+        "features": [
+          "MOD"
+        ],
+        "tableFormat": "VPX",
         "authors": [
           "HauntFreaks",
           "JPSalas"
         ],
-        "createdAt": 1526680800000,
-        "features": [
-          "MOD"
-        ],
+        "comment": "Detail MOD",
         "updatedAt": 1526680800000,
-        "tableFormat": "VPX",
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "UOa7DIIA",
-        "version": "1.0.3"
-      }
-    ],
-    "manufacturer": "Stern",
-    "type": "SS",
-    "tutorialFiles": [
-      {
-        "urls": [
-          {
-            "url": "https://www.youtube.com/watch?v=TRZ7RO2mvNY&list=PLcGmf6V32esB21BPVOBNiYCIp5q7mglPu&index=42"
-          }
-        ],
-        "authors": [
-          "AKM's Pinball Videos"
-        ],
-        "createdAt": 1774733645456,
-        "youtubeId": "TRZ7RO2mvNY",
-        "updatedAt": 1774733645456,
-        "title": "Ripley's Believe it or Not! pinball gameplay + commentary",
         "game": {
           "name": "Ripley's Believe it or Not!",
           "id": "MBiAY_Tg"
-        },
-        "id": "SPZkyf50Q5"
-      },
-      {
-        "authors": [
-          "Kongedam",
-          "Odradek"
-        ],
-        "createdAt": 1709460915568,
-        "youtubeId": "bEf1HI2GQH8",
-        "updatedAt": 1733861496386,
-        "url": "https://vpuniverse.com/files/file/18864-ripleys-believe-it-or-not-stern-2004-vpx-instruction-video/",
-        "title": "Ripley's Believe It or Not! (Stern 2004) - VPX Instruction Video",
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "rJEul_LwK9"
-      },
-      {
-        "authors": [
-          "PAPA Pinball",
-          "Bowen Kerins"
-        ],
-        "createdAt": 1705710645764,
-        "youtubeId": "ghtDxTljex8",
-        "updatedAt": 1705710661143,
-        "title": "Ripley's Believe it or Not Pinball Tutorial",
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "kpjLxrZs1E"
-      },
-      {
-        "authors": [
-          "AKM's Pinball Videos"
-        ],
-        "createdAt": 1473420600000,
-        "youtubeId": "3StbOeBh888",
-        "updatedAt": 1791948025286,
-        "title": "Ripley's Believe it or Not pinball machine gameplay + commentary (Stern, 2004)",
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "P68gxaSv04"
-      },
-      {
-        "authors": [
-          "Pinball Primer"
-        ],
-        "createdAt": 1792288433555,
-        "updatedAt": 1792288433555,
-        "url": "https://pinballprimer.github.io/ripleys_GRWyB.html",
-        "title": "Ripley's Believe It or Not! (Stern Pinball 2004)",
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "ervqZyTKzL"
-      }
-    ],
-    "theme": [
-      "Licensed Theme",
-      "Exploration",
-      "Adventure"
-    ],
-    "altColorFiles": [
-      {
-        "comment": "New cROMc format. DMDext 2.4.0 and latest VPinMame required.",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/28595-ripleys-believe-it-or-not%C2%AEstern-2004/"
-          }
-        ],
-        "type": "Serum",
-        "authors": [
-          "Flarben"
-        ],
-        "createdAt": 1769904000000,
-        "updatedAt": 1770031258006,
-        "fileName": "ripleys.cROMc",
-        "folder": "ripleys",
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "jwXC_1pvvj",
-        "version": "1.0.0"
-      },
-      {
-        "comment": "16 colors",
-        "urls": [
-          {
-            "url": "https://montetoncab.fr/leslipdejoane/Pincab/Medias/VPX/rom_color_pour_VPX_4_et_16_couleurs/DMD_Colorisee_patche/DMD_Colorise_16_color/Rypleysf/ripleysf/"
-          }
-        ],
-        "type": "Pin2DMD",
-        "authors": [
-          "Vbobrusev"
-        ],
-        "createdAt": 1584403200000,
-        "updatedAt": 1770031247807,
-        "fileName": "ripleysf",
-        "folder": "pin2dmd.pal",
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "HiyzrJHI",
-        "version": "1.0.1"
-      }
-    ],
-    "wheelArtFiles": [
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/24811-ripley-believe-it-or-not-animated/"
-          }
-        ],
-        "authors": [
-          "Sharkman68"
-        ],
-        "createdAt": 1744070400000,
-        "updatedAt": 1749380207900,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "-7Da6BA_mE",
-        "version": "1.0.0 (Animated)"
-      },
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/8993-pinup-system-wheel-ripleys-believe-it-or-not/"
-          }
-        ],
-        "authors": [
-          "Jlog06"
-        ],
-        "createdAt": 1643587200000,
-        "updatedAt": 1711110483933,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "2cmc1sBu",
-        "version": "1.0.0"
-      },
-      {
-        "id": "vW6D0mKP",
-        "authors": [
-          "Calium"
-        ],
-        "updatedAt": 1517439600000,
-        "version": "1.0",
-        "urls": [
-          {
-            "url": "https://mega.nz/#F!p3hREDgB!pEWMJvVQ7t3Sv_TmrxdU-w!52AzHIDR"
-          }
-        ],
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
         }
       },
       {
-        "comment": "Wheel Mega Pack",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/31875-any/"
-          }
+        "features": [
+          "Fleep",
+          "Hybrid",
+          "MOD",
+          "VR",
+          "incl. B2S",
+          "nFozzy"
         ],
-        "authors": [
-          "Blackval"
-        ],
-        "createdAt": 1789156780000,
-        "updatedAt": 1793333962428,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "lRDbZIcCdu",
-        "version": "1.0"
-      },
-      {
-        "comment": "Diagonal",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/32552-ripleys-believe-it-or-not-stern-2004-diagonale-style-wheel/"
-          }
-        ],
-        "authors": [
-          "vortex73"
-        ],
-        "createdAt": 1792060036000,
-        "updatedAt": 1793334359662,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "V_pAS-5st6",
-        "version": "1.0"
-      },
-      {
-        "comment": "Animated Glass Orb",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/26150-ripleys-believe-it-or-not-animated-glass-orb/"
-          }
-        ],
-        "authors": [
-          "Rickochet"
-        ],
-        "createdAt": 1761080637000,
-        "updatedAt": 1793335044346,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "PPi2lk6q-m",
-        "version": "2.0"
-      },
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/32836-ripleys-believe-it-or-not-stern-2003/"
-          }
-        ],
-        "authors": [
-          "peterparker1jr"
-        ],
-        "createdAt": 1793321630000,
-        "updatedAt": 1793499786168,
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "id": "GvSRCpRysn",
-        "version": "1.0"
-      }
-    ],
-    "povFiles": [
-      {
-        "game": {
-          "name": "Ripley's Believe it or Not!",
-          "id": "MBiAY_Tg"
-        },
-        "authors": [
-          "RajoJoey"
-        ],
-        "updatedAt": 1563141600000,
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/ZgLa9C7lwz_1798342919.webp",
+        "createdAt": 1798248024000,
+        "updatedAt": 1798342803903,
         "version": "1.0",
-        "urls": [
-          {
-            "url": "https://bit.ly/POVs_RaJo"
-          }
-        ],
-        "id": "gBtbB-oI"
-      }
-    ],
-    "b2sFiles": [
-      {
-        "comment": "",
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/10969-ripleys-believe-it-or-not-stern-2003-b2b-with-full-dmd/"
-          }
-        ],
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/z3tmoQbcUo_1752678648364.webp",
-        "features": [
-          "FullDMD"
-        ],
-        "createdAt": 1752537600000,
-        "authors": [
-          "HauntFreaks"
-        ],
-        "updatedAt": 1752678650662,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "z3tmoQbcUo",
-        "version": "4.0"
-      },
-      {
-        "urls": [
-          {
-            "broken": true,
-            "url": "https://vpuniverse.com/files/file/5861-ripleys-believe-it-or-not-rbion-stern-2003-authentic-b2s-backglass/"
-          }
-        ],
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927813.webp",
-        "authors": [
-          "HiRez00"
-        ],
-        "createdAt": 1647130824315,
-        "updatedAt": 1647130835651,
+        "id": "ZgLa9C7lwz",
+        "edition": "Odditorium 1933",
+        "tableFormat": "VPX",
+        "comment": "Mod of Ripley's Believe it or Not! (Stern 2004) by VPW",
         "game": {
           "name": "Ripley's Believe it or Not!",
           "id": "MBiAY_Tg"
         },
-        "id": "Ns4SGxt16W",
-        "version": "1.0.0"
-      },
-      {
+        "authors": [
+          "VPinWorkshop",
+          "VPW",
+          "Mcarter78",
+          "Iaakki",
+          "Benji",
+          "Sixtoe",
+          "Apophis",
+          "Rothbauerw",
+          "Bord",
+          "HauntFreaks",
+          "TastyWasps",
+          "PT5K",
+          "EBisLit",
+          "Kingdids",
+          "Kevv",
+          "Wylte",
+          "Passion4pins",
+          "JPSalas",
+          "Dielated"
+        ],
         "urls": [
           {
-            "url": "https://vpuniverse.com/files/file/5067-ripleys-believe-it-or-not-stern-2003/"
+            "url": "https://vpuniverse.com/files/file/33993-ripleys-believe-it-or-not-stern-2004-odditorium-1933-vpw-mod/"
           }
         ],
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927307.webp",
-        "authors": [
-          "Wildman"
-        ],
-        "updatedAt": 1647130793119,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "ktyjU-4Y",
-        "version": "2.0"
-      },
-      {
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/33213-ripleys-believe-it-or-not-stern-2004-b2s-2-screens/"
-          }
-        ],
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/xdMKfHIOVB_1795327256.webp",
-        "features": [
-          "2Screens"
-        ],
-        "createdAt": 1795196150000,
-        "authors": [
-          "Brescoudos"
-        ],
-        "updatedAt": 1795327252671,
-        "game": {
-          "id": "MBiAY_Tg",
-          "name": "Ripley's Believe it or Not!"
-        },
-        "id": "xdMKfHIOVB",
-        "version": "1.0"
+        "parentId": "K9My93lAbN"
       }
     ],
-    "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927813.webp"
+    "ruleFiles": [
+      {
+        "version": "1.0.0",
+        "createdAt": 1718582400000,
+        "id": "NQoLeEjTUs",
+        "authors": [
+          "Cheese3075"
+        ],
+        "updatedAt": 1731066452007,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/20564-ripleys-believe-it-or-not-stern-2004-instruction-card/"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "createdAt": 1707782400000,
+        "id": "jSvA8rCK18",
+        "authors": [
+          "FrankEnstein"
+        ],
+        "updatedAt": 1707914907521,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/18496-ripleys-believe-it-or-not-stern-2004-instruction-card/"
+          }
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "createdAt": 1790027583000,
+        "id": "_eJ5mZTRIS",
+        "authors": [
+          "kilazz"
+        ],
+        "updatedAt": 1791696001125,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/32041-ripleys-believe-it-or-not-stern-2004-instruction-card-rules-ripleys/"
+          }
+        ]
+      },
+      {
+        "version": "1.0",
+        "createdAt": 1794037434000,
+        "id": "2dKdMCsE8n",
+        "authors": [
+          "Skully63"
+        ],
+        "updatedAt": 1794110601029,
+        "game": {
+          "id": "MBiAY_Tg",
+          "name": "Ripley's Believe it or Not!"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/32992-ripleys-believe-it-or-not-stern-2003-table-rules/"
+          }
+        ]
+      }
+    ],
+    "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/MBiAY_Tg_b2s_1647291927813.webp",
+    "updatedAt": 1798342921916,
+    "name": "Ripley's Believe it or Not!"
   },
   {
     "romFiles": [
@@ -341601,6 +341928,24 @@
     "type": "SS",
     "wheelArtFiles": [
       {
+        "updatedAt": 1798283365522,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33991-the-forgotten-observatory-wheel-original-2026/"
+          }
+        ],
+        "createdAt": 1798231535000,
+        "version": "",
+        "game": {
+          "id": "oK_X2ii9pi",
+          "name": "The Forgotten Observatory"
+        },
+        "id": "wvinC5-OD1"
+      },
+      {
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/33916-the-forgotten-observatory-wheel/"
@@ -341653,7 +341998,27 @@
     "manufacturer": "Original",
     "year": 2026,
     "designers": [],
-    "createdAt": 1798030533650
+    "createdAt": 1798030533650,
+    "ruleFiles": [
+      {
+        "updatedAt": 1798283369266,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33992-the-forgotten-observatory-original-2026-rules-page/"
+          }
+        ],
+        "createdAt": 1798231716000,
+        "version": "",
+        "game": {
+          "id": "oK_X2ii9pi",
+          "name": "The Forgotten Observatory"
+        },
+        "id": "5449XyRUTV"
+      }
+    ]
   },
   {
     "ipdbUrl": "http://www.ipdb.org/machine.cgi?id=480",
@@ -409015,6 +409380,51 @@
     "ipdbUrl": "https://www.ipdb.org/machine.cgi?id=6841",
     "tableFiles": [
       {
+        "updatedAt": 1798364063541,
+        "authors": [
+          "LordTheRon",
+          "Duskmoor",
+          "Tartzani",
+          "Oqqsan",
+          "JoePicasso",
+          "iDigStuff",
+          "Apophis",
+          "DaRdog81",
+          "DarinVPCLE",
+          "HauntFreaks",
+          "ZandysArcade",
+          "wolfman",
+          "JPSalas",
+          "Godisnothere",
+          "Chucky",
+          "Springjack",
+          "Mrjcrane",
+          "Arngrim",
+          "Senseless"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33917-godzilla-pro-stern-2021-colour-and-bw-vr-mod-v10vpx/"
+          }
+        ],
+        "createdAt": 1798293622000,
+        "version": "1.2",
+        "features": [
+          "MOD",
+          "VR"
+        ],
+        "game": {
+          "id": "SE4QBZ9_qI",
+          "name": "Godzilla"
+        },
+        "comment": "",
+        "id": "F4BbcSR0y_",
+        "tableFormat": "VPX",
+        "parentId": "Sk54HREUHE",
+        "edition": "Pro",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/F4BbcSR0y__1798297193508.webp"
+      },
+      {
         "id": "Sk54HREUHE",
         "version": "1.1.4",
         "createdAt": 1797892641000,
@@ -409115,8 +409525,8 @@
       "FP"
     ],
     "broken": false,
-    "updatedAt": 1797934086377,
-    "lastCreatedAt": 1797892641000,
+    "updatedAt": 1798364063541,
+    "lastCreatedAt": 1798293622000,
     "id": "SE4QBZ9_qI",
     "type": "SS",
     "wheelArtFiles": [
@@ -436577,6 +436987,36 @@
     "id": "uA2t19UU2O",
     "tableFiles": [
       {
+        "version": "1.0",
+        "tableFormat": "VPX",
+        "comment": "Unspike Patch for TMNT (Stern / Data East remix) (Original 2021) by Cheese3075",
+        "createdAt": 1798016245000,
+        "parentId": "eiKQUmT6oX",
+        "id": "L_0D0H0yF6",
+        "authors": [
+          "Mesterial",
+          "Cheese3075",
+          "Bigus1",
+          "Pattyg234",
+          "Redbone"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33925-teenage-mutant-ninja-turtles-stern-data-east-remix-v286d-mod-patch/"
+          }
+        ],
+        "features": [
+          "VPU Patch",
+          "VR"
+        ],
+        "updatedAt": 1798308904208,
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/L_0D0H0yF6_1798030200.webp",
+        "game": {
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
+        }
+      },
+      {
         "version": "2.86",
         "tableFormat": "VPX",
         "comment": "",
@@ -436601,8 +437041,8 @@
         "updatedAt": 1793094752729,
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/eiKQUmT6oX_1732119944684.webp",
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       },
       {
@@ -436628,66 +437068,17 @@
         "updatedAt": 1720544867557,
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/sDjVbLN9mv_1720544589916.webp",
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
-        }
-      },
-      {
-        "version": "1.0",
-        "tableFormat": "VPX",
-        "comment": "Mod of Teenage Mutant Ninja Turtles (Stern / Data East remix) (Original 2021) by Cheese3075",
-        "createdAt": 1798016245000,
-        "parentId": "eiKQUmT6oX",
-        "id": "L_0D0H0yF6",
-        "authors": [
-          "Mesterial",
-          "Cheese3075",
-          "Bigus1",
-          "Pattyg234",
-          "Redbone"
-        ],
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/33925-teenage-mutant-ninja-turtles-stern-data-east-remix-v286d-mod-patch/"
-          }
-        ],
-        "features": [
-          "MOD",
-          "VPU Patch",
-          "VR"
-        ],
-        "updatedAt": 1798030178973,
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/L_0D0H0yF6_1798030200.webp",
-        "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       }
     ],
     "ruleFiles": [
       {
-        "updatedAt": 1730834254938,
-        "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
-        },
-        "version": "1.1.1",
-        "authors": [
-          "Cheese3075"
-        ],
-        "id": "Pf3u8wVPHo",
-        "createdAt": 1721952000000,
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/21102-teenage-muntant-ninja-turtles-2-stern-2020-data-east-1991-pattyg234-table/"
-          }
-        ]
-      },
-      {
         "updatedAt": 1798208288725,
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         },
         "version": "1.0",
         "authors": [
@@ -436700,6 +437091,24 @@
             "url": "https://vpuniverse.com/files/file/33960-teenage-mutant-ninja-turtles-stern-data-east-2021-rules-page/"
           }
         ]
+      },
+      {
+        "updatedAt": 1730834254938,
+        "game": {
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
+        },
+        "version": "1.1.1",
+        "authors": [
+          "Cheese3075"
+        ],
+        "id": "Pf3u8wVPHo",
+        "createdAt": 1721952000000,
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/21102-teenage-muntant-ninja-turtles-2-stern-2020-data-east-1991-pattyg234-table/"
+          }
+        ]
       }
     ],
     "type": "SS",
@@ -436708,8 +437117,8 @@
         "updatedAt": 1757272187000,
         "comment": "Animated Glass Orb",
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         },
         "version": "2.0",
         "authors": [
@@ -436745,13 +437154,13 @@
         "updatedAt": 1794786630743,
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/yu_JY0TuVW_1794786629188.webp",
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       }
     ],
     "players": 4,
-    "updatedAt": 1798208289732,
+    "updatedAt": 1798308904208,
     "year": 2021,
     "romFiles": [
       {
@@ -436768,8 +437177,8 @@
         ],
         "updatedAt": 1794786694860,
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       },
       {
@@ -436786,8 +437195,8 @@
         ],
         "updatedAt": 1794786545724,
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       }
     ],
@@ -436809,8 +437218,8 @@
         ],
         "updatedAt": 1794786584148,
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       },
       {
@@ -436829,11 +437238,12 @@
         ],
         "updatedAt": 1794034570520,
         "game": {
-          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)",
-          "id": "uA2t19UU2O"
+          "id": "uA2t19UU2O",
+          "name": "Teenage Mutant Ninja Turtles (Stern / Data East remix)"
         }
       }
-    ]
+    ],
+    "theme": []
   },
   {
     "theme": [
@@ -484596,6 +485006,24 @@
     "manufacturer": "Stern",
     "wheelArtFiles": [
       {
+        "updatedAt": 1798283365569,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33986-avatar-stern-2010-wheel-v2/"
+          }
+        ],
+        "createdAt": 1798226823000,
+        "version": "",
+        "game": {
+          "id": "W_p2sxKM",
+          "name": "James Cameron's Avatar"
+        },
+        "id": "w6GTXB-J2d"
+      },
+      {
         "updatedAt": 1781415923279,
         "id": "DBCpKtiJMi",
         "authors": [
@@ -488012,8 +488440,8 @@
           }
         ],
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "tableFormat": "VPX",
         "updatedAt": 1781036844594,
@@ -488068,8 +488496,8 @@
           }
         ],
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "tableFormat": "VPX",
         "updatedAt": 1792205674196,
@@ -488111,8 +488539,8 @@
         ],
         "id": "gq5ooxZW",
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "tableFormat": "VPX",
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/xAY4xs-N_table_1687307897153.webp",
@@ -488134,8 +488562,8 @@
         "title": " Rocky",
         "id": "SiAmauM8Kl",
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "updatedAt": 1755904241494,
         "createdAt": 1755904241494,
@@ -488151,7 +488579,7 @@
       "Licensed Theme",
       "Movie"
     ],
-    "updatedAt": 1797483660039,
+    "updatedAt": 1792205674196,
     "name": "Rocky",
     "lastCreatedAt": 1781036732428,
     "MPU": "Gottlieb System 80A",
@@ -488168,8 +488596,8 @@
         ],
         "updatedAt": 1563141600000,
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "authors": [
           "RajoJoey"
@@ -488179,6 +488607,24 @@
     ],
     "wheelArtFiles": [
       {
+        "updatedAt": 1798300332608,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33988-rocky-gottlieb1-992-v2/"
+          }
+        ],
+        "createdAt": 1798227071000,
+        "version": "",
+        "game": {
+          "id": "xAY4xs-N",
+          "name": "Rocky"
+        },
+        "id": "H8c1ciTYCB"
+      },
+      {
         "id": "c41z6e_2ND",
         "urls": [
           {
@@ -488186,8 +488632,8 @@
           }
         ],
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "updatedAt": 1764020430000,
         "createdAt": 1764020430000,
@@ -488206,8 +488652,8 @@
         "createdAt": 1638359747568,
         "updatedAt": 1638359765073,
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "authors": [
           "RajoJoey"
@@ -488223,8 +488669,8 @@
         "createdAt": 1638191718718,
         "updatedAt": 1638191731950,
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "authors": [
           "Pritch33"
@@ -488276,8 +488722,8 @@
           }
         ],
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "updatedAt": 1797483660038,
         "createdAt": 1797401417000,
@@ -488370,8 +488816,8 @@
           }
         ],
         "game": {
-          "name": "Rocky",
-          "id": "xAY4xs-N"
+          "id": "xAY4xs-N",
+          "name": "Rocky"
         },
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/746c46ccf3d2baa7dc74e15b99e3fd8b_b2s_1638191845901.webp",
         "updatedAt": 1638191846754,
@@ -489402,6 +489848,48 @@
     ],
     "id": "XCr_wKMOoz",
     "name": "Peter Pan"
+  },
+  {
+    "designers": [],
+    "id": "xd1jFv34eb",
+    "createdAt": 1798342733201,
+    "name": "Evil Dead",
+    "type": "SS",
+    "year": 2024,
+    "theme": [
+      "Horror"
+    ],
+    "tableFiles": [
+      {
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/VSfuifiL5e_1798342784.webp",
+        "game": {
+          "id": "xd1jFv34eb",
+          "name": "Evil Dead"
+        },
+        "id": "VSfuifiL5e",
+        "version": "1.1.35",
+        "features": [
+          "Fleep",
+          "MR",
+          "VR"
+        ],
+        "authors": [
+          "Duskmoor"
+        ],
+        "updatedAt": 1798342733282,
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33956-evil-dead-spooky-2024-vr-room-mod-vpmu/"
+          }
+        ],
+        "createdAt": 1798325572000
+      }
+    ],
+    "lastCreatedAt": 1798325572000,
+    "manufacturer": "Spooky Pinball",
+    "broken": false,
+    "updatedAt": 1798342786464
   },
   {
     "manufacturer": "Original",
@@ -512662,6 +513150,42 @@
   {
     "wheelArtFiles": [
       {
+        "updatedAt": 1798283365530,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33990-rgb-override-original-2026-tarscisio-wheel-v2/"
+          }
+        ],
+        "createdAt": 1798230150000,
+        "version": "",
+        "game": {
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
+        },
+        "id": "XbKYeW7870"
+      },
+      {
+        "updatedAt": 1798283365530,
+        "authors": [
+          "Skully63"
+        ],
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/33990-rgb-override-original-2026-tarscisio-wheel-v2/"
+          }
+        ],
+        "createdAt": 1798230150000,
+        "version": "",
+        "game": {
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
+        },
+        "id": "Iqw2bdVAj9"
+      },
+      {
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/33698-rgb-overdrive-wheel/"
@@ -512673,8 +513197,8 @@
         "version": "1.0",
         "updatedAt": 1796951664047,
         "game": {
-          "name": "RGB OVERRIDE",
-          "id": "yTjyQEtfWF"
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
         },
         "createdAt": 1796944376000,
         "id": "sVIBmuo5z8"
@@ -512691,8 +513215,8 @@
         "version": "1.0",
         "updatedAt": 1797043686670,
         "game": {
-          "name": "RGB OVERRIDE",
-          "id": "yTjyQEtfWF"
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
         },
         "createdAt": 1797028279000,
         "id": "mvMCmpAafl"
@@ -512718,8 +513242,8 @@
         "tableFormat": "VPX",
         "updatedAt": 1798207739142,
         "game": {
-          "name": "RGB OVERRIDE",
-          "id": "yTjyQEtfWF"
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
         },
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/3AyBrHcp_i_1796951305.webp",
         "createdAt": 1798207127000,
@@ -512742,8 +513266,8 @@
         "version": "1.0",
         "updatedAt": 1797043713599,
         "game": {
-          "name": "RGB OVERRIDE",
-          "id": "yTjyQEtfWF"
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
         },
         "createdAt": 1797027745000,
         "id": "Z6jJO2uTsY"
@@ -512769,18 +513293,19 @@
         "version": "1.27",
         "updatedAt": 1796951221334,
         "game": {
-          "name": "RGB OVERRIDE",
-          "id": "yTjyQEtfWF"
+          "id": "yTjyQEtfWF",
+          "name": "RGB OVERRIDE"
         },
         "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/z_SZ7CGT0o_1796951307.webp",
         "createdAt": 1796937370000,
         "id": "z_SZ7CGT0o"
       }
     ],
-    "updatedAt": 1798207739143,
+    "updatedAt": 1798207739142,
     "name": "RGB OVERRIDE",
     "createdAt": 1796951220646,
-    "id": "yTjyQEtfWF"
+    "id": "yTjyQEtfWF",
+    "theme": []
   },
   {
     "lastCreatedAt": 1297382400000,
@@ -533299,6 +533824,46 @@
     "type": "SS",
     "tableFiles": [
       {
+        "updatedAt": 1794949563639,
+        "authors": [
+          "Capnclaw",
+          "Allknowing2012",
+          "Balutito",
+          "Pin666",
+          "JPSalas",
+          "Burger",
+          "Cheese3075"
+        ],
+        "tableFormat": "VPX",
+        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/y9jtZk_ZyM_1757855239047.webp",
+        "comment": "",
+        "features": [
+          "MOD",
+          "incl. PuP",
+          "FlexDMD",
+          "no ROM",
+          "Music",
+          "Hybrid",
+          "VR",
+          "nFozzy",
+          "Fleep"
+        ],
+        "edition": "PuP-Pack Edition",
+        "parentId": "SvrEgR34QV",
+        "id": "y9jtZk_ZyM",
+        "game": {
+          "id": "_dOxi60nms",
+          "name": "KISS"
+        },
+        "urls": [
+          {
+            "url": "https://vpuniverse.com/files/file/22087-kiss-pinball-stern-2015-pup-pack-edition-2024/"
+          }
+        ],
+        "version": "2.0",
+        "createdAt": 1794960000000
+      },
+      {
         "version": "3.0",
         "createdAt": 1792047600000,
         "urls": [
@@ -533370,46 +533935,6 @@
         ],
         "version": "2.0",
         "createdAt": 1785888000000
-      },
-      {
-        "updatedAt": 1794949563639,
-        "authors": [
-          "Capnclaw",
-          "Allknowing2012",
-          "Balutito",
-          "Pin666",
-          "JPSalas",
-          "Burger",
-          "Cheese3075"
-        ],
-        "tableFormat": "VPX",
-        "imgUrl": "https://virtualpinballspreadsheet.github.io/vps-db/img/y9jtZk_ZyM_1757855239047.webp",
-        "comment": "",
-        "features": [
-          "MOD",
-          "incl. PuP",
-          "FlexDMD",
-          "no ROM",
-          "Music",
-          "Hybrid",
-          "VR",
-          "nFozzy",
-          "Fleep"
-        ],
-        "edition": "PuP-Pack Edition",
-        "parentId": "SvrEgR34QV",
-        "id": "y9jtZk_ZyM",
-        "game": {
-          "id": "_dOxi60nms",
-          "name": "KISS"
-        },
-        "urls": [
-          {
-            "url": "https://vpuniverse.com/files/file/22087-kiss-pinball-stern-2015-pup-pack-edition-2024/"
-          }
-        ],
-        "version": "2.0",
-        "createdAt": 1794960000000
       },
       {
         "version": "1.1",
@@ -533611,7 +534136,7 @@
     "mediaPackFiles": [
       {
         "version": "1.4",
-        "createdAt": 1688256000000,
+        "createdAt": 1730505600000,
         "urls": [
           {
             "url": "https://vpuniverse.com/files/file/4954-kiss-stern-2015-media-pack/"
