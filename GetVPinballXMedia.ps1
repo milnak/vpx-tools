@@ -1,7 +1,8 @@
 # Code loosely based on https://github.com/evilwraith/vpinfe/blob/master/common/vpsdb.py
 [CmdletBinding()]
 Param(
-    [string]$TableFolder = '.\tables'
+    [string]$TableFolder = '.\tables',
+    [switch]$UseVpsDB
 )
 
 # Virtual Pinball Spreadsheet: https://virtualpinballspreadsheet.github.io
@@ -116,10 +117,10 @@ function DownloadMediaFile {
         Invoke-WebRequest -Uri $Url -OutFile $Filename
 
         $leaf = Split-Path -Leaf $Filename
-        Write-Host "Downloaded '$leaf' from VPinMedia"
+        Write-Host "  [Downloaded] $leaf"
     }
     catch {
-        Write-Warning "Failed to download '$Filename' from '$Url': $_"
+        Write-Warning "  [Failed] '$Filename' from '$Url': $_"
     }
 }
 
@@ -154,8 +155,7 @@ function DownloadMediaForTable {
         $mediaUrl = $Metadata.$Key
 
         if (-not $mediaUrl) {
-            # Write-Warning "No metadata found for key '$Key' for '$Filename'"
-            # $Metadata | Format-List
+            Write-Host "  [Unavailable] $(Split-Path -Leaf $Filename)"
             return $null
         }
 
@@ -167,7 +167,7 @@ function DownloadMediaForTable {
             $localMd5 = Get-FileHash -Path $Filename -Algorithm MD5 | Select-Object -ExpandProperty Hash
             # Write-Host "Local MD5 for $($Filename): $localMd5"
             if ($localMd5.ToLower() -eq $remoteMd5.ToLower()) {
-                Write-Verbose "MD5 matches for $Filename, skipping download."
+                # Write-Host "  [Up to date] $(Split-Path -Leaf $Filename)"
                 return
             }
 
@@ -332,6 +332,24 @@ function Get-VpsDb {
     }
 }
 
+function Write-MediaUrls {
+    param (
+        [string]$Label,
+        [object[]]$Urls
+    )
+
+    $availableUrls = @($Urls | Where-Object { $_ } | Select-Object -Unique)
+    Write-Host "  ${Label}:"
+    if ($availableUrls.Count -eq 0) {
+        Write-Host "    (none available)"
+        return
+    }
+
+    foreach ($url in $availableUrls) {
+        Write-Host "    $url"
+    }
+}
+
 ###############################################################
 # MAIN
 
@@ -343,15 +361,33 @@ $vpsdbData = Get-Content -Path $vpsdbPath -Raw -errorAction Stop | ConvertFrom-J
 ####
 
 Write-Verbose "Reading VPX tables from $TableFolder"
-$tableFiles = Get-ChildItem -File -Include '*.vpx' -Path $TableFolder -Recurse
+$tableFiles = @(Get-ChildItem -File -Include '*.vpx' -Path $TableFolder -Recurse)
 $tablesCount = $tableFiles.Count
 
-$vpinmediadbjson = DownloadMediaJson
+if ($tablesCount -eq 0) {
+    Write-Warning "No VPX tables found in '$TableFolder'."
+    return
+}
+
+$mediaSource = if ($UseVpsDB) { 'VPSdb (links only)' } else { 'VPinMedia (downloads)' }
+Write-Host "Checking $tablesCount table(s) in '$TableFolder'"
+Write-Host "Media source: $mediaSource"
+
+if (-not $UseVpsDB) {
+    $vpinmediadbjson = DownloadMediaJson
+}
 
 for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
     $tableFile = $tableFiles[$tableIndex]
 
     $tableBaseName = $tableFile.BaseName
+
+    Write-Host ""
+    Write-Host "[$($tableIndex + 1)/$tablesCount] $tableBaseName"
+    Write-Progress `
+        -Activity "Checking media" `
+        -Status $tableBaseName `
+        -PercentComplete (($tableIndex / $tablesCount) * 100)
 
     $tableInfo = ParseTableNameFromDir -DirectoryName $tableBaseName
 
@@ -371,36 +407,55 @@ for ($tableIndex = 0; $tableIndex -lt $tablesCount; $tableIndex++) {
 
     $tableFullName = "$($tableInfo.name) ($($tableInfo.manufacturer) $($tableInfo.year))"
 
-    Write-Progress `
-        -Activity "Checking Media ($($tableIndex + 1)/$tablesCount)" `
-        -Status $tableBaseName `
-        -PercentComplete (($tableIndex / $tablesCount) * 100)
+    if (-not $UseVpsDB) {
+        $tableMediaJson = $vpinmediadbjson.$($lookupResult.id)
+        if ($tableMediaJson) {
+            Write-Verbose "vpinmedia JSON for table: $($tableFullName) [$vpsDbId]: $($tableMediaJson | ConvertTo-Json -Compress)"
 
-    $tableMediaJson = $vpinmediadbjson.$($lookupResult.id)
-    if ($tableMediaJson) {
-        Write-Verbose "vpinmedia JSON for table: $($tableFullName) [$vpsDbId]: $($tableMediaJson | ConvertTo-Json -Compress)"
-
-        DownloadMediaForTable `
-            -TableMediaJson $tableMediaJson `
-            -TableDirectoryName $tableFile.DirectoryName `
-            -Tableid $vpsDbId `
-            -TableFullName $tableFullName
+            DownloadMediaForTable `
+                -TableMediaJson $tableMediaJson `
+                -TableDirectoryName $tableFile.DirectoryName `
+                -VpsDbId $vpsDbId `
+                -TableFullName $tableFullName
+        }
+        else {
+            Write-Warning "No VPinMedia entry found for '$tableFullName' [$vpsDbId]."
+        }
     }
-    # else {
-    #     # try VPS DB as a backup for media
+
+    # if ($UseVpsDB) {
     #     $json = $vpsdbData | Where-Object { $_.id -eq $vpsDbId }
     #     if ($json) {
-    #         Write-Host "Found data in vpsdb for $($tableFullName):"
-    #         Write-Host "Table Image:"
-    #         Write-Host ($json.tableFiles | Where-Object tableFormat -eq 'VPX' | Select-Object -ExpandProperty imgUrl)
-    #         Write-Host "B2S Files:"
-    #         Write-Host ($json.b2sFiles | Select-Object -ExpandProperty urls)
-    #         Write-Host "Wheel Art Files:"
-    #         Write-Host ($json.wheelArtFiles | Select-Object -ExpandProperty urls)
-    #         Write-Host "Topper Files:"
-    #         Write-Host ($json.topperFiles | Select-Object -ExpandProperty urls)
+    #         # $mediaFolder = Join-Path -Path $tableFile.DirectoryName -ChildPath 'medias'
+
+    #         $file = "$mediaFolder\(Playfield) $tableFullName"
+
+    #         if ((Get-ChildItem -File "$File\*").Count -eq 0) {
+    #             Write-MediaUrls -Label 'Table images' -Urls @(
+    #                 $json.tableFiles | Where-Object tableFormat -eq 'VPX' | ForEach-Object { $_.imgUrl }
+    #             )
+    #         }
+
+    #         $file = "$($tableFile.DirectoryName)\(Playfield) $tableFullName.directb2s"
+    #         if (-not (Test-Path -PathType Leaf -Path $file)) {
+    #             Write-MediaUrls -Label 'B2S files' -Urls @(
+    #                 $json.b2sFiles | ForEach-Object { $_.urls } | ForEach-Object { $_.url }
+    #             )
+    #         }
+
+    #         Write-MediaUrls -Label 'Wheel art files' -Urls @(
+    #             $json.wheelArtFiles | ForEach-Object { $_.urls } | ForEach-Object { $_.url }
+    #         )
+    #         Write-MediaUrls -Label 'Topper files' -Urls @(
+    #             $json.topperFiles | ForEach-Object { $_.urls } | ForEach-Object { $_.url }
+    #         )
     #     }
+    #     else {
+    #         Write-Warning "No VpsDB entry found for '$tableFullName' [$vpsDbId]."
+    #     }
+
+    #     Start-Sleep 5
     # }
 }
 
-Write-Progress -Activity "Downloading media" -Status "Completed" -PercentComplete 100
+Write-Progress -Activity "Checking media" -Completed
